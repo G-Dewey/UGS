@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<event version="2.0" uid="test-123456" type="a-f-G-U-C" how="m-g" time="{{time}}" start="{{start}}" stale="{{stale}}">
+  <point lat="50.000000" lon="1.000000" hae="0.0" ce="9999999.0" le="9999999.0"/>
+  <detail>
+    <contact callsign="Trail Cam"/>
+    <remarks>Person detected here.</remarks>
+  </detail>
+</event>

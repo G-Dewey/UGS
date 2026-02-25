@@ -1,0 +1,2955 @@
+[!] Motion detected at 2025-12-16 17:55:00.053809
+[2025-12-16 17:55:02.506614] Camera opened and frame captured.
+[2025-12-16 17:55:03.725629] YOLO: No person detected.
+[2025-12-16 17:55:03.728060] Camera released.
+[!] Motion detected at 2025-12-16 17:55:04.728537
+[2025-12-16 17:55:06.911514] Camera opened and frame captured.
+[2025-12-16 17:55:08.336475] [!] Exception in detect_person_yolo: [Errno 2] No such file or directory: '/home/pi/wintak_pipeline/template.jgw'
+[2025-12-16 17:55:08.338850] Camera released.
+[!] Motion detected at 2025-12-16 17:55:14.606524
+[2025-12-16 17:55:17.135008] Camera opened and frame captured.
+[2025-12-16 17:55:18.291823] YOLO: No person detected.
+[2025-12-16 17:55:18.294401] Camera released.
+[!] Motion detected at 2025-12-16 17:55:19.294904
+[2025-12-16 17:55:21.497346] Camera opened and frame captured.
+[2025-12-16 17:55:22.682225] YOLO: No person detected.
+[2025-12-16 17:55:22.684629] Camera released.
+[!] Motion detected at 2025-12-16 17:55:36.792398
+[2025-12-16 17:55:39.218232] Camera opened and frame captured.
+[2025-12-16 17:55:40.583795] [!] Exception in detect_person_yolo: [Errno 2] No such file or directory: '/home/pi/wintak_pipeline/template.jgw'
+[2025-12-16 17:55:40.586178] Camera released.
+[!] Motion detected at 2025-12-16 17:55:41.586672
+[2025-12-16 17:55:43.760015] Camera opened and frame captured.
+[2025-12-16 17:55:44.979701] YOLO: No person detected.
+[2025-12-16 17:55:44.982136] Camera released.
+[!] Motion detected at 2025-12-16 17:55:48.331653
+[2025-12-16 17:55:50.860297] Camera opened and frame captured.
+[2025-12-16 17:55:52.025749] YOLO: No person detected.
+[2025-12-16 17:55:52.028479] Camera released.
+[!] Motion detected at 2025-12-16 17:55:53.029097
+[2025-12-16 17:55:55.215198] Camera opened and frame captured.
+[2025-12-16 17:55:56.406387] YOLO: No person detected.
+[2025-12-16 17:55:56.409195] Camera released.
+[!] Motion detected at 2025-12-16 17:56:00.468642
+[2025-12-16 17:56:03.224617] Camera opened and frame captured.
+[2025-12-16 17:56:04.351996] YOLO: No person detected.
+[2025-12-16 17:56:04.354599] Camera released.
+[!] Motion detected at 2025-12-16 17:56:05.355087
+[2025-12-16 17:56:07.541882] Camera opened and frame captured.
+[2025-12-16 17:56:08.737447] YOLO: No person detected.
+[2025-12-16 17:56:08.739921] Camera released.
+[!] Motion detected at 2025-12-16 17:56:12.831808
+[2025-12-16 17:56:15.260443] Camera opened and frame captured.
+[2025-12-16 17:56:16.420602] YOLO: No person detected.
+[2025-12-16 17:56:16.423304] Camera released.
+[!] Motion detected at 2025-12-16 17:56:17.423785
+[2025-12-16 17:56:19.703204] Camera opened and frame captured.
+[2025-12-16 17:56:20.906692] YOLO: No person detected.
+[2025-12-16 17:56:20.909275] Camera released.
+[!] Motion detected at 2025-12-16 17:57:13.386689
+[2025-12-16 17:57:22.490519] Camera opened and frame captured.
+[2025-12-16 17:57:23.699809] YOLO: No person detected.
+[2025-12-16 17:57:23.703044] Camera released.
+[!] Motion detected at 2025-12-16 17:57:46.435075
+[2025-12-16 17:57:48.956686] Camera opened and frame captured.
+[2025-12-16 17:57:50.103071] YOLO: No person detected.
+[2025-12-16 17:57:50.109510] Camera released.
+[!] Motion detected at 2025-12-16 17:57:51.109963
+[2025-12-16 17:57:53.288637] Camera opened and frame captured.
+[2025-12-16 17:57:54.475891] YOLO: No person detected.
+[2025-12-16 17:57:54.478591] Camera released.
+[!] Motion detected at 2025-12-16 17:57:58.581453
+[2025-12-16 17:58:01.011728] Camera opened and frame captured.
+[2025-12-16 17:58:02.155564] YOLO: No person detected.
+[2025-12-16 17:58:02.164989] Camera released.
+[!] Motion detected at 2025-12-16 17:58:03.165734
+[2025-12-16 17:58:05.461337] Camera opened and frame captured.
+[2025-12-16 17:58:06.713500] YOLO: No person detected.
+[2025-12-16 17:58:06.719726] Camera released.
+[!] Motion detected at 2025-12-16 17:58:48.108226
+[2025-12-16 17:58:50.652620] Camera opened and frame captured.
+20251216_175852 - YOLO detected person
+  Image saved to: /home/pi/detections/person_20251216_175852.jpg
+  Metadata saved to: /home/pi/metadata/person_20251216_175852.json
+  URL saved as: http://192.168.0.125:5000/detections/person_20251216_175852.jpg
+[2025-12-16 17:58:52.340029] Camera released.
+[!] Motion detected at 2025-12-16 17:58:53.342871
+[2025-12-16 17:58:54.183626] [!] Failed to open camera.
+[2025-12-16 17:58:54.186248] [!] switching to cam 1 fail. 
+[2025-12-16 17:58:54.186578] Camera released.
+[!] Motion detected at 2025-12-16 17:58:55.190216
+[2025-12-16 17:58:56.017743] [!] Failed to open camera.
+[2025-12-16 17:58:56.020130] [!] switching to cam 1 fail. 
+[2025-12-16 17:58:56.020424] Camera released.
+[!] Motion detected at 2025-12-16 17:59:00.299658
+[2025-12-16 17:59:01.095870] [!] Failed to open camera.
+[2025-12-16 17:59:01.099014] [!] switching to cam 1 fail. 
+[2025-12-16 17:59:01.100185] Camera released.
+[!] Motion detected at 2025-12-16 17:59:02.109335
+[2025-12-16 17:59:05.114943] Camera opened and frame captured.
+[2025-12-16 17:59:06.496396] YOLO: No person detected.
+[2025-12-16 17:59:06.498969] Camera released.
+[!] Motion detected at 2025-12-16 17:59:07.501557
+[2025-12-16 17:59:09.793432] Camera opened and frame captured.
+[2025-12-16 17:59:11.211597] YOLO: No person detected.
+[2025-12-16 17:59:11.214457] Camera released.
+[!] Motion detected at 2025-12-16 18:00:21.867519
+[2025-12-16 18:02:36.288363] Camera opened and frame captured.
+[2025-12-16 18:02:38.048194] YOLO: No person detected.
+[2025-12-16 18:02:38.057957] Camera released.
+[!] Motion detected at 2025-12-16 18:04:05.308230
+[2025-12-16 18:04:07.969242] Camera opened and frame captured.
+[2025-12-16 18:04:09.380681] YOLO: No person detected.
+[2025-12-16 18:04:09.384407] Camera released.
+[!] Motion detected at 2025-12-16 18:04:10.385265
+[2025-12-16 18:04:12.726712] Camera opened and frame captured.
+[2025-12-16 18:04:14.243071] YOLO: No person detected.
+[2025-12-16 18:04:14.246897] Camera released.
+[!] Motion detected at 2025-12-16 18:05:45.455182
+[2025-12-16 18:05:48.013844] Camera opened and frame captured.
+20251216_180549 - YOLO detected person
+  Image saved to: /home/pi/detections/person_20251216_180549.jpg
+  Metadata saved to: /home/pi/metadata/person_20251216_180549.json
+  URL saved as: http://192.168.0.125:5000/detections/person_20251216_180549.jpg
+[2025-12-16 18:05:49.411627] Camera released.
+[!] Motion detected at 2025-12-16 18:05:50.414387
+[2025-12-16 18:05:51.069189] [!] Failed to open camera.
+[2025-12-16 18:05:51.071814] [!] switching to cam 1 fail. 
+[2025-12-16 18:05:51.072191] Camera released.
+[!] Motion detected at 2025-12-16 18:05:52.075583
+[2025-12-16 18:05:52.713004] [!] Failed to open camera.
+[2025-12-16 18:05:52.715632] [!] switching to cam 1 fail. 
+[2025-12-16 18:05:52.715921] Camera released.
+[!] Motion detected at 2025-12-16 18:05:53.719044
+[2025-12-16 18:05:54.360209] [!] Failed to open camera.
+[2025-12-16 18:05:54.362843] [!] switching to cam 1 fail. 
+[2025-12-16 18:05:54.363133] Camera released.
+[!] Motion detected at 2025-12-16 18:05:56.303438
+[2025-12-16 18:05:56.994335] [!] Failed to open camera.
+[2025-12-16 18:05:56.997232] [!] switching to cam 1 fail. 
+[2025-12-16 18:05:56.998133] Camera released.
+[!] Motion detected at 2025-12-16 18:05:58.002378
+[2025-12-16 18:05:58.635886] [!] Failed to open camera.
+[2025-12-16 18:05:58.638236] [!] switching to cam 1 fail. 
+[2025-12-16 18:05:58.638714] Camera released.
+[!] Motion detected at 2025-12-16 18:05:59.641829
+[2025-12-16 18:06:02.217984] Camera opened and frame captured.
+20251216_180603 - YOLO detected person
+  Image saved to: /home/pi/detections/person_20251216_180603.jpg
+  Metadata saved to: /home/pi/metadata/person_20251216_180603.json
+  URL saved as: http://192.168.0.125:5000/detections/person_20251216_180603.jpg
+[2025-12-16 18:06:03.629483] Camera released.
+[!] Motion detected at 2025-12-16 18:06:04.631403
+[2025-12-16 18:06:05.268497] [!] Failed to open camera.
+[2025-12-16 18:06:05.271089] [!] switching to cam 1 fail. 
+[2025-12-16 18:06:05.271337] Camera released.
+[!] Motion detected at 2025-12-16 18:06:07.746498
+[2025-12-16 18:06:08.663325] [!] Failed to open camera.
+[2025-12-16 18:06:08.665663] [!] switching to cam 1 fail. 
+[2025-12-16 18:06:08.666086] Camera released.
+[!] Motion detected at 2025-12-16 18:06:09.669371
+[2025-12-16 18:06:10.301769] [!] Failed to open camera.
+[2025-12-16 18:06:10.304151] [!] switching to cam 1 fail. 
+[2025-12-16 18:06:10.304533] Camera released.
+[!] Motion detected at 2025-12-16 18:06:11.307591
+[2025-12-16 18:06:11.940253] [!] Failed to open camera.
+[2025-12-16 18:06:11.942555] [!] switching to cam 1 fail. 
+[2025-12-16 18:06:11.942838] Camera released.
+[!] Motion detected at 2025-12-16 18:06:12.945976
+[2025-12-16 18:06:13.616664] [!] Failed to open camera.
+[2025-12-16 18:06:13.619352] [!] switching to cam 1 fail. 
+[2025-12-16 18:06:13.619619] Camera released.
+[!] Motion detected at 2025-12-16 18:06:14.622905
+[2025-12-16 18:06:16.791108] Camera opened and frame captured.
+[2025-12-16 18:06:17.924647] YOLO: No person detected.
+[2025-12-16 18:06:17.945618] Camera released.
+[!] Motion detected at 2025-12-17 11:34:40.533029
+[2025-12-17 11:34:55.031629] Camera opened and frame captured.
+[2025-12-17 11:34:56.847754] YOLO: No person detected.
+[2025-12-17 11:34:56.857689] Camera released.
+[!] Motion detected at 2025-12-17 11:36:24.588037
+[2025-12-17 11:36:27.113791] Camera opened and frame captured.
+[2025-12-17 11:36:28.287908] YOLO: No person detected.
+[2025-12-17 11:36:28.290177] Camera released.
+[!] Motion detected at 2025-12-17 11:36:29.290600
+[2025-12-17 11:36:31.484609] Camera opened and frame captured.
+[2025-12-17 11:36:32.688050] YOLO: No person detected.
+[2025-12-17 11:36:32.690418] Camera released.
+[!] Motion detected at 2025-12-17 11:38:18.677876
+[2025-12-17 11:38:21.073224] Camera opened and frame captured.
+[2025-12-17 11:38:22.275864] YOLO: No person detected.
+[2025-12-17 11:38:22.278205] Camera released.
+[!] Motion detected at 2025-12-17 11:38:23.278655
+[2025-12-17 11:38:25.450902] Camera opened and frame captured.
+[2025-12-17 11:38:26.735169] YOLO: No person detected.
+[2025-12-17 11:38:26.737392] Camera released.
+[!] Motion detected at 2025-12-17 11:38:29.521233
+[2025-12-17 11:38:31.889537] Camera opened and frame captured.
+[2025-12-17 11:38:33.101390] YOLO: No person detected.
+[2025-12-17 11:38:33.103672] Camera released.
+[!] Motion detected at 2025-12-17 11:38:34.104159
+[2025-12-17 11:38:36.296796] Camera opened and frame captured.
+[2025-12-17 11:38:37.481199] YOLO: No person detected.
+[2025-12-17 11:38:37.483387] Camera released.
+[!] Motion detected at 2025-12-17 11:38:40.858421
+[2025-12-17 11:38:43.322730] Camera opened and frame captured.
+[2025-12-17 11:38:44.503349] YOLO: No person detected.
+[2025-12-17 11:38:44.505842] Camera released.
+[!] Motion detected at 2025-12-17 11:38:45.506278
+[2025-12-17 11:38:47.677123] Camera opened and frame captured.
+[2025-12-17 11:38:48.859798] YOLO: No person detected.
+[2025-12-17 11:38:48.862134] Camera released.
+[!] Motion detected at 2025-12-17 11:41:36.986077
+[2025-12-17 11:41:39.342629] Camera opened and frame captured.
+[2025-12-17 11:41:40.539160] YOLO: No person detected.
+[2025-12-17 11:41:40.541425] Camera released.
+[!] Motion detected at 2025-12-17 11:41:41.541839
+[2025-12-17 11:41:43.830358] Camera opened and frame captured.
+[2025-12-17 11:41:44.986989] YOLO: No person detected.
+[2025-12-17 11:41:44.989272] Camera released.
+[!] Motion detected at 2025-12-17 11:42:50.560572
+[2025-12-17 11:42:53.217338] Camera opened and frame captured.
+[2025-12-17 11:42:54.360990] YOLO: No person detected.
+[2025-12-17 11:42:54.371802] Camera released.
+[!] Motion detected at 2025-12-17 11:42:55.372309
+[2025-12-17 11:42:57.533273] Camera opened and frame captured.
+[2025-12-17 11:42:58.734621] YOLO: No person detected.
+[2025-12-17 11:42:58.736964] Camera released.
+[!] Motion detected at 2025-12-17 11:43:46.382507
+[2025-12-17 11:43:48.903399] Camera opened and frame captured.
+[2025-12-17 11:43:50.049364] YOLO: No person detected.
+[2025-12-17 11:43:50.056299] Camera released.
+[!] Motion detected at 2025-12-17 11:43:51.056700
+[2025-12-17 11:43:53.329567] Camera opened and frame captured.
+[2025-12-17 11:43:54.529294] YOLO: No person detected.
+[2025-12-17 11:43:54.531608] Camera released.
+[!] Motion detected at 2025-12-17 11:44:02.129938
+[2025-12-17 11:44:04.569271] Camera opened and frame captured.
+[2025-12-17 11:44:05.699276] YOLO: No person detected.
+[2025-12-17 11:44:05.723649] Camera released.
+[!] Motion detected at 2025-12-17 11:44:06.724125
+[2025-12-17 11:44:09.005839] Camera opened and frame captured.
+[2025-12-17 11:44:10.190547] YOLO: No person detected.
+[2025-12-17 11:44:10.193405] Camera released.
+[!] Motion detected at 2025-12-17 11:44:14.675438
+[2025-12-17 11:44:17.092671] Camera opened and frame captured.
+[2025-12-17 11:44:18.239143] YOLO: No person detected.
+[2025-12-17 11:44:18.247027] Camera released.
+[!] Motion detected at 2025-12-17 11:44:19.247623
+[2025-12-17 11:44:21.531626] Camera opened and frame captured.
+[2025-12-17 11:44:22.729532] YOLO: No person detected.
+[2025-12-17 11:44:22.732022] Camera released.
+[!] Motion detected at 2025-12-17 11:44:26.212606
+[2025-12-17 11:44:28.753967] Camera opened and frame captured.
+[2025-12-17 11:44:29.899153] YOLO: No person detected.
+[2025-12-17 11:44:29.908376] Camera released.
+[!] Motion detected at 2025-12-17 11:44:30.908808
+[2025-12-17 11:44:33.189360] Camera opened and frame captured.
+[2025-12-17 11:44:34.373561] YOLO: No person detected.
+[2025-12-17 11:44:34.375822] Camera released.
+[!] Motion detected at 2025-12-17 11:44:37.554430
+[2025-12-17 11:44:39.922795] Camera opened and frame captured.
+[2025-12-17 11:44:41.119541] YOLO: No person detected.
+[2025-12-17 11:44:41.122014] Camera released.
+[!] Motion detected at 2025-12-17 11:44:42.122444
+[2025-12-17 11:44:44.397521] Camera opened and frame captured.
+[2025-12-17 11:44:45.563125] YOLO: No person detected.
+[2025-12-17 11:44:45.565662] Camera released.
+[!] Motion detected at 2025-12-17 11:44:49.789168
+[2025-12-17 11:44:52.329261] Camera opened and frame captured.
+[2025-12-17 11:44:53.454179] YOLO: No person detected.
+[2025-12-17 11:44:53.456798] Camera released.
+[!] Motion detected at 2025-12-17 11:44:54.457236
+[2025-12-17 11:44:56.724667] Camera opened and frame captured.
+[2025-12-17 11:44:57.931060] YOLO: No person detected.
+[2025-12-17 11:44:57.933525] Camera released.
+[!] Motion detected at 2025-12-17 11:45:03.628896
+[2025-12-17 11:45:06.045216] Camera opened and frame captured.
+[2025-12-17 11:45:07.199030] YOLO: No person detected.
+[2025-12-17 11:45:07.201344] Camera released.
+[!] Motion detected at 2025-12-17 11:45:08.201802
+[2025-12-17 11:45:10.481563] Camera opened and frame captured.
+[2025-12-17 11:45:11.675771] YOLO: No person detected.
+[2025-12-17 11:45:11.678196] Camera released.
+[!] Motion detected at 2025-12-17 11:45:15.866838
+[2025-12-17 11:45:18.405308] Camera opened and frame captured.
+[2025-12-17 11:45:19.523868] YOLO: No person detected.
+[2025-12-17 11:45:19.526070] Camera released.
+[!] Motion detected at 2025-12-17 11:45:20.526476
+[2025-12-17 11:45:22.705394] Camera opened and frame captured.
+[2025-12-17 11:45:23.873321] YOLO: No person detected.
+[2025-12-17 11:45:23.875535] Camera released.
+[!] Motion detected at 2025-12-17 11:45:26.702103
+[2025-12-17 11:45:29.060434] Camera opened and frame captured.
+[2025-12-17 11:45:30.236039] YOLO: No person detected.
+[2025-12-17 11:45:30.238152] Camera released.
+[!] Motion detected at 2025-12-17 11:45:31.238553
+[2025-12-17 11:45:33.412098] Camera opened and frame captured.
+[2025-12-17 11:45:34.579665] YOLO: No person detected.
+[2025-12-17 11:45:34.582054] Camera released.
+[!] Motion detected at 2025-12-17 11:45:43.358188
+[2025-12-17 11:45:45.777362] Camera opened and frame captured.
+[2025-12-17 11:45:46.892394] YOLO: No person detected.
+[2025-12-17 11:45:46.894741] Camera released.
+[!] Motion detected at 2025-12-17 11:45:47.895167
+[2025-12-17 11:45:50.071107] Camera opened and frame captured.
+[2025-12-17 11:45:51.249675] YOLO: No person detected.
+[2025-12-17 11:45:51.252042] Camera released.
+[!] Motion detected at 2025-12-17 11:45:58.214306
+[2025-12-17 11:46:00.645912] Camera opened and frame captured.
+[2025-12-17 11:46:01.765594] YOLO: No person detected.
+[2025-12-17 11:46:01.767942] Camera released.
+[!] Motion detected at 2025-12-17 11:46:02.768394
+[2025-12-17 11:46:05.041639] Camera opened and frame captured.
+[2025-12-17 11:46:06.254558] YOLO: No person detected.
+[2025-12-17 11:46:06.256814] Camera released.
+[!] Motion detected at 2025-12-17 11:46:10.560641
+[2025-12-17 11:46:12.991603] Camera opened and frame captured.
+[2025-12-17 11:46:14.117706] YOLO: No person detected.
+[2025-12-17 11:46:14.120213] Camera released.
+[!] Motion detected at 2025-12-17 11:46:15.120668
+[2025-12-17 11:46:17.303472] Camera opened and frame captured.
+[2025-12-17 11:46:18.447029] YOLO: No person detected.
+[2025-12-17 11:46:18.455944] Camera released.
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          [!] Motion detected at 2025-12-17 11:46:54.361550
+[2025-12-17 11:47:11.490753] Camera opened and frame captured.
+[2025-12-17 11:47:13.158572] YOLO: No person detected.
+[2025-12-17 11:47:13.168311] Camera released.
+[!] Motion detected at 2025-12-17 11:47:59.443760
+[2025-12-17 11:48:01.925939] Camera opened and frame captured.
+[2025-12-17 11:48:03.101935] YOLO: No person detected.
+[2025-12-17 11:48:03.104582] Camera released.
+[!] Motion detected at 2025-12-17 11:48:04.105409
+[2025-12-17 11:48:06.296472] Camera opened and frame captured.
+[2025-12-17 11:48:07.484807] YOLO: No person detected.
+[2025-12-17 11:48:07.487413] Camera released.
+[!] Motion detected at 2025-12-17 11:48:10.582506
+[2025-12-17 11:48:12.954086] Camera opened and frame captured.
+[2025-12-17 11:48:14.167730] YOLO: No person detected.
+[2025-12-17 11:48:14.170176] Camera released.
+[!] Motion detected at 2025-12-17 11:48:15.170630
+[2025-12-17 11:48:17.345656] Camera opened and frame captured.
+[2025-12-17 11:48:18.702815] YOLO: No person detected.
+[2025-12-17 11:48:18.705287] Camera released.
+[!] Motion detected at 2025-12-17 11:48:22.531971
+[2025-12-17 11:48:24.909525] Camera opened and frame captured.
+[2025-12-17 11:48:26.130698] YOLO: No person detected.
+[2025-12-17 11:48:26.132956] Camera released.
+[!] Motion detected at 2025-12-17 11:48:27.133436
+[2025-12-17 11:48:29.315678] Camera opened and frame captured.
+[2025-12-17 11:48:30.500452] YOLO: No person detected.
+[2025-12-17 11:48:30.502416] Camera released.
+[!] Motion detected at 2025-12-17 11:48:38.092352
+[2025-12-17 11:48:40.555560] Camera opened and frame captured.
+[2025-12-17 11:48:41.698002] YOLO: No person detected.
+[2025-12-17 11:48:41.709864] Camera released.
+[!] Motion detected at 2025-12-17 11:48:42.710285
+[2025-12-17 11:48:45.075476] Camera opened and frame captured.
+[2025-12-17 11:48:46.227496] YOLO: No person detected.
+[2025-12-17 11:48:46.230041] Camera released.
+[!] Motion detected at 2025-12-17 11:48:50.744912
+[2025-12-17 11:48:53.162064] Camera opened and frame captured.
+[2025-12-17 11:48:54.323306] YOLO: No person detected.
+[2025-12-17 11:48:54.325639] Camera released.
+[!] Motion detected at 2025-12-17 11:48:55.326071
+[2025-12-17 11:48:57.512921] Camera opened and frame captured.
+[2025-12-17 11:48:58.714379] YOLO: No person detected.
+[2025-12-17 11:48:58.716716] Camera released.
+[!] Motion detected at 2025-12-17 11:49:02.483603
+[2025-12-17 11:49:05.234217] Camera opened and frame captured.
+[2025-12-17 11:49:06.352378] YOLO: No person detected.
+[2025-12-17 11:49:06.354810] Camera released.
+[!] Motion detected at 2025-12-17 11:49:07.355457
+[2025-12-17 11:49:09.526485] Camera opened and frame captured.
+[2025-12-17 11:49:10.787748] YOLO: No person detected.
+[2025-12-17 11:49:10.790030] Camera released.
+[!] Motion detected at 2025-12-17 11:49:15.253973
+[2025-12-17 11:49:17.690099] Camera opened and frame captured.
+[2025-12-17 11:49:18.879210] YOLO: No person detected.
+[2025-12-17 11:49:18.881386] Camera released.
+[!] Motion detected at 2025-12-17 11:49:19.881800
+[2025-12-17 11:49:22.066217] Camera opened and frame captured.
+[2025-12-17 11:49:23.284119] YOLO: No person detected.
+[2025-12-17 11:49:23.286374] Camera released.
+[!] Motion detected at 2025-12-17 11:49:27.991750
+[2025-12-17 11:49:30.433137] Camera opened and frame captured.
+[2025-12-17 11:49:31.552085] YOLO: No person detected.
+[2025-12-17 11:49:31.554447] Camera released.
+[!] Motion detected at 2025-12-17 11:49:32.554923
+[2025-12-17 11:49:34.724436] Camera opened and frame captured.
+[2025-12-17 11:49:35.956540] YOLO: No person detected.
+[2025-12-17 11:49:35.978404] Camera released.
+[!] Motion detected at 2025-12-17 11:49:39.933019
+[2025-12-17 11:49:42.362743] Camera opened and frame captured.
+[2025-12-17 11:49:43.517026] YOLO: No person detected.
+[2025-12-17 11:49:43.519346] Camera released.
+[!] Motion detected at 2025-12-17 11:49:44.519759
+[2025-12-17 11:49:46.699875] Camera opened and frame captured.
+[2025-12-17 11:49:47.965148] YOLO: No person detected.
+[2025-12-17 11:49:47.967520] Camera released.
+[!] Motion detected at 2025-12-17 11:49:51.871701
+[2025-12-17 11:49:54.304755] Camera opened and frame captured.
+[2025-12-17 11:49:55.449863] YOLO: No person detected.
+[2025-12-17 11:49:55.459394] Camera released.
+[!] Motion detected at 2025-12-17 11:49:56.459868
+[2025-12-17 11:49:58.638122] Camera opened and frame captured.
+[2025-12-17 11:49:59.825189] YOLO: No person detected.
+[2025-12-17 11:49:59.827605] Camera released.
+[!] Motion detected at 2025-12-17 11:50:02.804445
+[2025-12-17 11:50:05.157033] Camera opened and frame captured.
+[2025-12-17 11:50:06.360037] YOLO: No person detected.
+[2025-12-17 11:50:06.362243] Camera released.
+[!] Motion detected at 2025-12-17 11:50:07.362718
+[2025-12-17 11:50:09.526282] Camera opened and frame captured.
+[2025-12-17 11:50:10.725579] YOLO: No person detected.
+[2025-12-17 11:50:10.727852] Camera released.
+[!] Motion detected at 2025-12-17 11:50:17.549779
+[2025-12-17 11:50:20.096110] Camera opened and frame captured.
+[2025-12-17 11:50:21.252713] YOLO: No person detected.
+[2025-12-17 11:50:21.255006] Camera released.
+[!] Motion detected at 2025-12-17 11:50:22.255435
+[2025-12-17 11:50:24.530633] Camera opened and frame captured.
+[2025-12-17 11:50:25.748741] YOLO: No person detected.
+[2025-12-17 11:50:25.751238] Camera released.
+[!] Motion detected at 2025-12-17 11:50:28.387127
+[2025-12-17 11:50:30.855220] Camera opened and frame captured.
+[2025-12-17 11:50:32.067802] YOLO: No person detected.
+[2025-12-17 11:50:32.070013] Camera released.
+[!] Motion detected at 2025-12-17 11:50:33.070425
+[2025-12-17 11:50:35.246374] Camera opened and frame captured.
+[2025-12-17 11:50:36.459485] YOLO: No person detected.
+[2025-12-17 11:50:36.461563] Camera released.
+[!] Motion detected at 2025-12-17 11:50:39.923816
+[2025-12-17 11:50:42.299090] Camera opened and frame captured.
+[2025-12-17 11:50:43.519155] YOLO: No person detected.
+[2025-12-17 11:50:43.521649] Camera released.
+[!] Motion detected at 2025-12-17 11:50:44.522120
+[2025-12-17 11:50:46.687955] Camera opened and frame captured.
+[2025-12-17 11:50:47.891293] YOLO: No person detected.
+[2025-12-17 11:50:47.893757] Camera released.
+[!] Motion detected at 2025-12-17 11:50:51.661491
+[2025-12-17 11:50:54.033843] Camera opened and frame captured.
+[2025-12-17 11:50:55.277397] YOLO: No person detected.
+[2025-12-17 11:50:55.287874] Camera released.
+[!] Motion detected at 2025-12-17 11:50:56.288280
+[2025-12-17 11:50:58.463324] Camera opened and frame captured.
+[2025-12-17 11:50:59.659103] YOLO: No person detected.
+[2025-12-17 11:50:59.661393] Camera released.
+[!] Motion detected at 2025-12-17 11:51:03.999426
+[2025-12-17 11:51:06.532256] Camera opened and frame captured.
+[2025-12-17 11:51:07.675764] YOLO: No person detected.
+[2025-12-17 11:51:07.686575] Camera released.
+[!] Motion detected at 2025-12-17 11:51:08.687223
+[2025-12-17 11:51:10.864292] Camera opened and frame captured.
+[2025-12-17 11:51:12.048395] YOLO: No person detected.
+[2025-12-17 11:51:12.050755] Camera released.
+[!] Motion detected at 2025-12-17 11:51:18.047535
+[2025-12-17 11:51:20.464065] Camera opened and frame captured.
+[2025-12-17 11:51:21.608220] YOLO: No person detected.
+[2025-12-17 11:51:21.618283] Camera released.
+[!] Motion detected at 2025-12-17 11:51:22.618707
+[2025-12-17 11:51:24.800041] Camera opened and frame captured.
+[2025-12-17 11:51:26.003548] YOLO: No person detected.
+[2025-12-17 11:51:26.005834] Camera released.
+[!] Motion detected at 2025-12-17 11:51:30.079989
+[2025-12-17 11:51:32.520289] Camera opened and frame captured.
+[2025-12-17 11:51:33.635359] YOLO: No person detected.
+[2025-12-17 11:51:33.637740] Camera released.
+[!] Motion detected at 2025-12-17 11:51:34.638147
+[2025-12-17 11:51:36.916938] Camera opened and frame captured.
+[2025-12-17 11:51:38.088310] YOLO: No person detected.
+[2025-12-17 11:51:38.090732] Camera released.
+[!] Motion detected at 2025-12-17 11:51:41.613700
+[2025-12-17 11:51:44.140805] Camera opened and frame captured.
+[2025-12-17 11:51:45.254633] YOLO: No person detected.
+[2025-12-17 11:51:45.257111] Camera released.
+[!] Motion detected at 2025-12-17 11:51:46.257521
+[2025-12-17 11:51:48.433106] Camera opened and frame captured.
+[2025-12-17 11:51:49.625741] YOLO: No person detected.
+[2025-12-17 11:51:49.628161] Camera released.
+[!] Motion detected at 2025-12-17 11:51:53.352926
+[2025-12-17 11:51:55.798452] Camera opened and frame captured.
+[2025-12-17 11:51:56.908488] YOLO: No person detected.
+[2025-12-17 11:51:56.910783] Camera released.
+[!] Motion detected at 2025-12-17 11:51:57.911199
+[2025-12-17 11:52:00.074351] Camera opened and frame captured.
+[2025-12-17 11:52:01.246560] YOLO: No person detected.
+[2025-12-17 11:52:01.248883] Camera released.
+[!] Motion detected at 2025-12-17 11:52:05.591098
+[2025-12-17 11:52:08.024255] Camera opened and frame captured.
+[2025-12-17 11:52:09.146324] YOLO: No person detected.
+[2025-12-17 11:52:09.148681] Camera released.
+[!] Motion detected at 2025-12-17 11:52:10.149123
+[2025-12-17 11:52:12.315661] Camera opened and frame captured.
+[2025-12-17 11:52:13.528139] YOLO: No person detected.
+[2025-12-17 11:52:13.530281] Camera released.
+[!] Motion detected at 2025-12-17 11:52:16.419357
+[2025-12-17 11:52:18.789517] Camera opened and frame captured.
+[2025-12-17 11:52:19.941125] YOLO: No person detected.
+[2025-12-17 11:52:19.943458] Camera released.
+[!] Motion detected at 2025-12-17 11:52:20.943871
+[2025-12-17 11:52:23.116226] Camera opened and frame captured.
+[2025-12-17 11:52:24.270069] YOLO: No person detected.
+[2025-12-17 11:52:24.272353] Camera released.
+[!] Motion detected at 2025-12-17 11:52:28.148572
+[2025-12-17 11:52:30.505073] Camera opened and frame captured.
+[2025-12-17 11:52:31.669814] YOLO: No person detected.
+[2025-12-17 11:52:31.672208] Camera released.
+[!] Motion detected at 2025-12-17 11:52:32.672629
+[2025-12-17 11:52:34.839553] Camera opened and frame captured.
+[2025-12-17 11:52:36.009423] YOLO: No person detected.
+[2025-12-17 11:52:36.011789] Camera released.
+[!] Motion detected at 2025-12-17 11:52:40.391526
+[2025-12-17 11:52:42.923270] Camera opened and frame captured.
+[2025-12-17 11:52:44.062277] YOLO: No person detected.
+[2025-12-17 11:52:44.077727] Camera released.
+[!] Motion detected at 2025-12-17 11:52:45.078212
+[2025-12-17 11:52:47.359628] Camera opened and frame captured.
+[2025-12-17 11:52:48.539212] YOLO: No person detected.
+[2025-12-17 11:52:48.541810] Camera released.
+[!] Motion detected at 2025-12-17 11:52:53.933787
+[2025-12-17 11:52:56.338170] Camera opened and frame captured.
+[2025-12-17 11:52:57.469560] YOLO: No person detected.
+[2025-12-17 11:52:57.492711] Camera released.
+[!] Motion detected at 2025-12-17 11:52:58.493426
+[2025-12-17 11:53:00.772036] Camera opened and frame captured.
+[2025-12-17 11:53:01.951116] YOLO: No person detected.
+[2025-12-17 11:53:01.953518] Camera released.
+[!] Motion detected at 2025-12-17 11:53:04.769174
+[2025-12-17 11:53:07.157075] Camera opened and frame captured.
+[2025-12-17 11:53:08.322484] YOLO: No person detected.
+[2025-12-17 11:53:08.324937] Camera released.
+[!] Motion detected at 2025-12-17 11:53:09.325589
+[2025-12-17 11:53:11.604462] Camera opened and frame captured.
+[2025-12-17 11:53:12.763146] YOLO: No person detected.
+[2025-12-17 11:53:12.765657] Camera released.
+[!] Motion detected at 2025-12-17 11:53:15.603986
+[2025-12-17 11:53:17.976213] Camera opened and frame captured.
+[2025-12-17 11:53:19.172713] YOLO: No person detected.
+[2025-12-17 11:53:19.175080] Camera released.
+[!] Motion detected at 2025-12-17 11:53:20.175536
+[2025-12-17 11:53:22.442065] Camera opened and frame captured.
+[2025-12-17 11:53:23.632527] YOLO: No person detected.
+[2025-12-17 11:53:23.634801] Camera released.
+[!] Motion detected at 2025-12-17 11:53:26.744995
+[2025-12-17 11:53:29.117969] Camera opened and frame captured.
+[2025-12-17 11:53:30.282931] YOLO: No person detected.
+[2025-12-17 11:53:30.285441] Camera released.
+[!] Motion detected at 2025-12-17 11:53:31.285907
+[2025-12-17 11:53:33.567722] Camera opened and frame captured.
+[2025-12-17 11:53:34.724918] YOLO: No person detected.
+[2025-12-17 11:53:34.727399] Camera released.
+[!] Motion detected at 2025-12-17 11:53:38.784090
+[2025-12-17 11:53:41.210457] Camera opened and frame captured.
+[2025-12-17 11:53:42.327940] YOLO: No person detected.
+[2025-12-17 11:53:42.330281] Camera released.
+[!] Motion detected at 2025-12-17 11:53:43.330779
+[2025-12-17 11:53:45.501738] Camera opened and frame captured.
+[2025-12-17 11:53:46.719654] YOLO: No person detected.
+[2025-12-17 11:53:46.721927] Camera released.
+[!] Motion detected at 2025-12-17 11:53:50.631124
+[2025-12-17 11:53:53.180688] Camera opened and frame captured.
+[2025-12-17 11:53:54.304216] YOLO: No person detected.
+[2025-12-17 11:53:54.306616] Camera released.
+[!] Motion detected at 2025-12-17 11:53:55.307129
+[2025-12-17 11:53:57.821462] Camera opened and frame captured.
+[2025-12-17 11:53:58.999977] YOLO: No person detected.
+[2025-12-17 11:53:59.002267] Camera released.
+[!] Motion detected at 2025-12-17 11:54:02.473354
+[2025-12-17 11:54:04.867785] Camera opened and frame captured.
+[2025-12-17 11:54:06.005237] YOLO: No person detected.
+[2025-12-17 11:54:06.022181] Camera released.
+[!] Motion detected at 2025-12-17 11:54:07.022642
+[2025-12-17 11:54:09.290384] Camera opened and frame captured.
+[2025-12-17 11:54:10.507017] YOLO: No person detected.
+[2025-12-17 11:54:10.509351] Camera released.
+[!] Motion detected at 2025-12-17 11:54:13.211322
+[2025-12-17 11:54:15.682277] Camera opened and frame captured.
+[2025-12-17 11:54:16.806806] YOLO: No person detected.
+[2025-12-17 11:54:16.809027] Camera released.
+[!] Motion detected at 2025-12-17 11:54:17.809479
+[2025-12-17 11:54:20.116557] Camera opened and frame captured.
+[2025-12-17 11:54:21.268709] YOLO: No person detected.
+[2025-12-17 11:54:21.271050] Camera released.
+[!] Motion detected at 2025-12-17 11:54:35.283303
+[2025-12-17 11:54:37.743395] Camera opened and frame captured.
+[2025-12-17 11:54:38.940156] YOLO: No person detected.
+[2025-12-17 11:54:38.942578] Camera released.
+[!] Motion detected at 2025-12-17 11:54:39.943074
+[2025-12-17 11:54:42.213463] Camera opened and frame captured.
+[2025-12-17 11:54:43.427716] YOLO: No person detected.
+[2025-12-17 11:54:43.430113] Camera released.
+                                                  [!] Motion detected at 2025-12-17 11:56:31.172696
+[2025-12-17 11:56:45.660462] Camera opened and frame captured.
+[2025-12-17 11:56:47.351084] YOLO: No person detected.
+[2025-12-17 11:56:47.360655] Camera released.
+[!] Motion detected at 2025-12-17 11:57:08.477592
+[2025-12-17 11:57:10.894844] Camera opened and frame captured.
+[2025-12-17 11:57:12.040846] YOLO: No person detected.
+[2025-12-17 11:57:12.049628] Camera released.
+[!] Motion detected at 2025-12-17 11:57:13.050040
+[2025-12-17 11:57:15.330313] Camera opened and frame captured.
+[2025-12-17 11:57:16.524627] YOLO: No person detected.
+[2025-12-17 11:57:16.527028] Camera released.
+[!] Motion detected at 2025-12-17 11:58:39.426264
+[2025-12-17 11:58:41.776896] Camera opened and frame captured.
+[2025-12-17 11:58:42.958807] YOLO: No person detected.
+[2025-12-17 11:58:42.961177] Camera released.
+[!] Motion detected at 2025-12-17 11:58:43.961770
+[2025-12-17 11:58:46.128915] Camera opened and frame captured.
+[2025-12-17 11:58:47.302333] YOLO: No person detected.
+[2025-12-17 11:58:47.304513] Camera released.
+[!] Motion detected at 2025-12-17 11:58:51.564088
+[2025-12-17 11:58:54.083922] Camera opened and frame captured.
+[2025-12-17 11:58:55.225096] YOLO: No person detected.
+[2025-12-17 11:58:55.238516] Camera released.
+[!] Motion detected at 2025-12-17 11:58:56.239019
+[2025-12-17 11:58:58.436178] Camera opened and frame captured.
+[2025-12-17 11:58:59.661521] YOLO: No person detected.
+[2025-12-17 11:58:59.663686] Camera released.
+[!] Motion detected at 2025-12-17 11:59:15.346753
+[2025-12-17 11:59:17.751282] Camera opened and frame captured.
+[2025-12-17 11:59:18.902722] YOLO: No person detected.
+[2025-12-17 11:59:18.905771] Camera released.
+[!] Motion detected at 2025-12-17 11:59:19.906241
+[2025-12-17 11:59:22.083208] Camera opened and frame captured.
+[2025-12-17 11:59:23.286877] YOLO: No person detected.
+[2025-12-17 11:59:23.289036] Camera released.
+[!] Motion detected at 2025-12-17 11:59:57.891992
+[2025-12-17 12:00:00.324942] Camera opened and frame captured.
+[2025-12-17 12:00:01.473380] YOLO: No person detected.
+[2025-12-17 12:00:01.477943] Camera released.
+[!] Motion detected at 2025-12-17 12:00:02.478522
+[2025-12-17 12:00:04.675769] Camera opened and frame captured.
+[2025-12-17 12:00:05.828128] YOLO: No person detected.
+[2025-12-17 12:00:05.830578] Camera released.
+[!] Motion detected at 2025-12-17 12:00:45.347662
+[2025-12-17 12:00:48.099291] Camera opened and frame captured.
+[2025-12-17 12:00:49.223033] YOLO: No person detected.
+[2025-12-17 12:00:49.225616] Camera released.
+[!] Motion detected at 2025-12-17 12:00:50.226233
+[2025-12-17 12:00:52.492968] Camera opened and frame captured.
+[2025-12-17 12:00:53.675839] YOLO: No person detected.
+[2025-12-17 12:00:53.678357] Camera released.
+[!] Motion detected at 2025-12-17 12:01:07.646138
+[2025-12-17 12:01:10.173414] Camera opened and frame captured.
+[2025-12-17 12:01:11.289103] YOLO: No person detected.
+[2025-12-17 12:01:11.291482] Camera released.
+[!] Motion detected at 2025-12-17 12:01:12.291908
+[2025-12-17 12:01:14.470091] Camera opened and frame captured.
+[2025-12-17 12:01:15.652101] YOLO: No person detected.
+[2025-12-17 12:01:15.654610] Camera released.
+[!] Motion detected at 2025-12-17 12:01:21.688126
+[2025-12-17 12:01:24.235541] Camera opened and frame captured.
+[2025-12-17 12:01:25.377199] YOLO: No person detected.
+[2025-12-17 12:01:25.390143] Camera released.
+[!] Motion detected at 2025-12-17 12:01:26.390600
+[2025-12-17 12:01:28.566791] Camera opened and frame captured.
+[2025-12-17 12:01:29.724463] YOLO: No person detected.
+[2025-12-17 12:01:29.726864] Camera released.
+[!] Motion detected at 2025-12-17 12:01:33.329618
+[2025-12-17 12:01:35.860572] Camera opened and frame captured.
+[2025-12-17 12:01:36.975958] YOLO: No person detected.
+[2025-12-17 12:01:36.978393] Camera released.
+[!] Motion detected at 2025-12-17 12:01:37.978836
+[2025-12-17 12:01:40.153726] Camera opened and frame captured.
+[2025-12-17 12:01:41.330476] YOLO: No person detected.
+[2025-12-17 12:01:41.332648] Camera released.
+[!] Motion detected at 2025-12-17 12:01:59.222619
+[2025-12-17 12:02:01.658382] Camera opened and frame captured.
+[2025-12-17 12:02:02.773459] YOLO: No person detected.
+[2025-12-17 12:02:02.775856] Camera released.
+[!] Motion detected at 2025-12-17 12:02:03.776306
+[2025-12-17 12:02:05.951675] Camera opened and frame captured.
+[2025-12-17 12:02:07.114531] YOLO: No person detected.
+[2025-12-17 12:02:07.116741] Camera released.
+[!] Motion detected at 2025-12-17 12:02:12.467798
+[2025-12-17 12:02:14.973561] Camera opened and frame captured.
+[2025-12-17 12:02:16.107796] YOLO: No person detected.
+[2025-12-17 12:02:16.127968] Camera released.
+[!] Motion detected at 2025-12-17 12:02:17.128411
+[2025-12-17 12:02:19.305930] Camera opened and frame captured.
+[2025-12-17 12:02:20.451240] YOLO: No person detected.
+[2025-12-17 12:02:20.457375] Camera released.
+[!] Motion detected at 2025-12-17 12:03:30.042674
+[2025-12-17 12:03:32.581338] Camera opened and frame captured.
+[2025-12-17 12:03:33.707889] YOLO: No person detected.
+[2025-12-17 12:03:33.710274] Camera released.
+[!] Motion detected at 2025-12-17 12:03:34.710707
+[2025-12-17 12:03:36.873591] Camera opened and frame captured.
+[2025-12-17 12:03:38.053327] YOLO: No person detected.
+[2025-12-17 12:03:38.055616] Camera released.
+[!] Motion detected at 2025-12-17 12:08:41.625670
+[2025-12-17 12:08:44.147832] Camera opened and frame captured.
+[2025-12-17 12:08:45.268716] YOLO: No person detected.
+[2025-12-17 12:08:45.271012] Camera released.
+[!] Motion detected at 2025-12-17 12:08:46.271446
+[2025-12-17 12:08:48.542320] Camera opened and frame captured.
+[2025-12-17 12:08:49.711626] YOLO: No person detected.
+[2025-12-17 12:08:49.714000] Camera released.
+[!] Motion detected at 2025-12-17 12:09:10.120201
+[2025-12-17 12:09:12.527359] Camera opened and frame captured.
+[2025-12-17 12:09:13.646216] YOLO: No person detected.
+[2025-12-17 12:09:13.648475] Camera released.
+[!] Motion detected at 2025-12-17 12:09:14.648890
+[2025-12-17 12:09:16.922220] Camera opened and frame captured.
+[2025-12-17 12:09:18.090472] YOLO: No person detected.
+[2025-12-17 12:09:18.092846] Camera released.
+[!] Motion detected at 2025-12-17 12:13:46.007257
+[2025-12-17 12:13:48.428920] Camera opened and frame captured.
+[2025-12-17 12:13:49.552274] YOLO: No person detected.
+[2025-12-17 12:13:49.554665] Camera released.
+[!] Motion detected at 2025-12-17 12:13:50.555085
+[2025-12-17 12:13:52.719969] Camera opened and frame captured.
+[2025-12-17 12:13:53.906234] YOLO: No person detected.
+[2025-12-17 12:13:53.908601] Camera released.
+[!] Motion detected at 2025-12-17 12:13:56.943225
+[2025-12-17 12:13:59.425276] Camera opened and frame captured.
+[2025-12-17 12:14:00.600427] YOLO: No person detected.
+[2025-12-17 12:14:00.602949] Camera released.
+[!] Motion detected at 2025-12-17 12:14:01.603420
+[2025-12-17 12:14:03.871989] Camera opened and frame captured.
+[2025-12-17 12:14:05.047900] YOLO: No person detected.
+[2025-12-17 12:14:05.050158] Camera released.
+[!] Motion detected at 2025-12-17 12:12:57.170182
+[2025-12-17 12:13:11.407123] Camera opened and frame captured.
+[2025-12-17 12:13:13.061119] YOLO: No person detected.
+[2025-12-17 12:13:13.071021] Camera released.
+[!] Motion detected at 2025-12-17 12:13:14.071678
+[2025-12-17 12:13:16.354551] Camera opened and frame captured.
+[2025-12-17 12:13:17.493186] YOLO: No person detected.
+[2025-12-17 12:13:17.507196] Camera released.
+[!] Motion detected at 2025-12-17 12:13:19.016547
+[2025-12-17 12:13:21.402558] Camera opened and frame captured.
+[2025-12-17 12:13:22.625267] YOLO: No person detected.
+[2025-12-17 12:13:22.627715] Camera released.
+[!] Motion detected at 2025-12-17 12:13:23.628174
+[2025-12-17 12:13:25.910756] Camera opened and frame captured.
+[2025-12-17 12:13:27.102936] YOLO: No person detected.
+[2025-12-17 12:13:27.105120] Camera released.
+[!] Motion detected at 2025-12-17 12:13:30.855810
+[2025-12-17 12:13:33.224815] Camera opened and frame captured.
+[2025-12-17 12:13:34.380819] YOLO: No person detected.
+[2025-12-17 12:13:34.383108] Camera released.
+[!] Motion detected at 2025-12-17 12:13:35.383510
+[2025-12-17 12:13:37.553204] Camera opened and frame captured.
+[2025-12-17 12:13:38.749698] YOLO: No person detected.
+[2025-12-17 12:13:38.752063] Camera released.
+[!] Motion detected at 2025-12-17 12:13:47.415443
+[2025-12-17 12:13:49.957803] Camera opened and frame captured.
+[2025-12-17 12:13:51.094670] YOLO: No person detected.
+[2025-12-17 12:13:51.112379] Camera released.
+[!] Motion detected at 2025-12-17 12:13:52.112903
+[2025-12-17 12:13:54.292141] Camera opened and frame captured.
+[2025-12-17 12:13:55.488730] YOLO: No person detected.
+[2025-12-17 12:13:55.491152] Camera released.
+[!] Motion detected at 2025-12-17 12:13:59.053682
+[2025-12-17 12:14:01.463803] Camera opened and frame captured.
+[2025-12-17 12:14:02.619345] YOLO: No person detected.
+[2025-12-17 12:14:02.621710] Camera released.
+[!] Motion detected at 2025-12-17 12:14:03.622130
+[2025-12-17 12:14:05.900681] Camera opened and frame captured.
+[2025-12-17 12:14:07.084383] YOLO: No person detected.
+[2025-12-17 12:14:07.086499] Camera released.
+[!] Motion detected at 2025-12-17 12:14:11.194265
+[2025-12-17 12:14:13.628046] Camera opened and frame captured.
+[2025-12-17 12:14:14.752839] YOLO: No person detected.
+[2025-12-17 12:14:14.755326] Camera released.
+[!] Motion detected at 2025-12-17 12:14:15.755848
+[2025-12-17 12:14:18.279275] Camera opened and frame captured.
+[2025-12-17 12:14:19.460997] YOLO: No person detected.
+[2025-12-17 12:14:19.463278] Camera released.
+[!] Motion detected at 2025-12-17 12:14:24.451253
+[2025-12-17 12:14:26.982310] Camera opened and frame captured.
+[2025-12-17 12:14:28.097931] YOLO: No person detected.
+[2025-12-17 12:14:28.100138] Camera released.
+[!] Motion detected at 2025-12-17 12:14:29.100552
+[2025-12-17 12:14:31.275967] Camera opened and frame captured.
+[2025-12-17 12:14:32.448549] YOLO: No person detected.
+[2025-12-17 12:14:32.450778] Camera released.
+[!] Motion detected at 2025-12-17 12:14:44.418342
+[2025-12-17 12:14:46.947995] Camera opened and frame captured.
+[2025-12-17 12:14:48.088017] YOLO: No person detected.
+[2025-12-17 12:14:48.102491] Camera released.
+[!] Motion detected at 2025-12-17 12:14:49.102938
+[2025-12-17 12:14:51.396612] Camera opened and frame captured.
+[2025-12-17 12:14:52.583399] YOLO: No person detected.
+[2025-12-17 12:14:52.585758] Camera released.
+[!] Motion detected at 2025-12-17 12:14:59.475939
+[2025-12-17 12:15:01.889498] Camera opened and frame captured.
+[2025-12-17 12:15:03.032032] YOLO: No person detected.
+[2025-12-17 12:15:03.044155] Camera released.
+[!] Motion detected at 2025-12-17 12:15:04.044602
+[2025-12-17 12:15:06.324713] Camera opened and frame captured.
+[2025-12-17 12:15:07.509439] YOLO: No person detected.
+[2025-12-17 12:15:07.511889] Camera released.
+[!] Motion detected at 2025-12-17 12:15:10.813298
+[2025-12-17 12:15:13.298100] Camera opened and frame captured.
+[2025-12-17 12:15:14.413378] YOLO: No person detected.
+[2025-12-17 12:15:14.415619] Camera released.
+[!] Motion detected at 2025-12-17 12:15:15.416084
+[2025-12-17 12:15:17.610380] Camera opened and frame captured.
+[2025-12-17 12:15:18.797019] YOLO: No person detected.
+[2025-12-17 12:15:18.799370] Camera released.
+[!] Motion detected at 2025-12-17 12:15:23.350432
+[2025-12-17 12:15:25.814770] Camera opened and frame captured.
+[2025-12-17 12:15:26.999377] YOLO: No person detected.
+[2025-12-17 12:15:27.001451] Camera released.
+[!] Motion detected at 2025-12-17 12:15:28.001877
+[2025-12-17 12:15:30.388714] Camera opened and frame captured.
+[2025-12-17 12:15:31.553204] YOLO: No person detected.
+[2025-12-17 12:15:31.555554] Camera released.
+[!] Motion detected at 2025-12-17 12:15:34.196663
+[2025-12-17 12:15:36.726599] Camera opened and frame captured.
+[2025-12-17 12:15:37.852164] YOLO: No person detected.
+[2025-12-17 12:15:37.854516] Camera released.
+[!] Motion detected at 2025-12-17 12:15:38.854932
+[2025-12-17 12:15:41.040098] Camera opened and frame captured.
+[2025-12-17 12:15:42.220884] YOLO: No person detected.
+[2025-12-17 12:15:42.223092] Camera released.
+[!] Motion detected at 2025-12-17 12:15:46.227678
+[2025-12-17 12:15:48.650844] Camera opened and frame captured.
+[2025-12-17 12:15:49.790324] YOLO: No person detected.
+[2025-12-17 12:15:49.805330] Camera released.
+[!] Motion detected at 2025-12-17 12:15:50.805782
+[2025-12-17 12:15:52.987495] Camera opened and frame captured.
+[2025-12-17 12:15:54.147912] YOLO: No person detected.
+[2025-12-17 12:15:54.150159] Camera released.
+                                                                                                                                                   [!] Motion detected at 2025-12-17 12:12:38.012875
+[2025-12-17 12:12:53.687053] Camera opened and frame captured.
+[2025-12-17 12:12:55.398004] YOLO: No person detected.
+[2025-12-17 12:12:55.408807] Camera released.
+[!] Motion detected at 2025-12-17 12:12:56.409881
+[2025-12-17 12:12:58.614544] Camera opened and frame captured.
+[2025-12-17 12:12:59.824463] YOLO: No person detected.
+[2025-12-17 12:12:59.827147] Camera released.
+[!] Motion detected at 2025-12-17 12:13:03.604767
+[2025-12-17 12:13:05.984468] Camera opened and frame captured.
+[2025-12-17 12:13:07.157864] YOLO: No person detected.
+[2025-12-17 12:13:07.160464] Camera released.
+[!] Motion detected at 2025-12-17 12:13:08.161009
+[2025-12-17 12:13:10.338022] Camera opened and frame captured.
+[2025-12-17 12:13:11.508179] YOLO: No person detected.
+[2025-12-17 12:13:11.510591] Camera released.
+[!] Motion detected at 2025-12-17 12:13:15.043347
+[2025-12-17 12:13:17.509929] Camera opened and frame captured.
+[2025-12-17 12:13:18.682416] YOLO: No person detected.
+[2025-12-17 12:13:18.684960] Camera released.
+[!] Motion detected at 2025-12-17 12:13:19.685571
+[2025-12-17 12:13:22.030818] Camera opened and frame captured.
+[2025-12-17 12:13:23.258514] YOLO: No person detected.
+[2025-12-17 12:13:23.280551] Camera released.
+[!] Motion detected at 2025-12-17 12:13:26.881662
+[2025-12-17 12:13:29.321554] Camera opened and frame captured.
+[2025-12-17 12:13:30.492545] YOLO: No person detected.
+[2025-12-17 12:13:30.494867] Camera released.
+[!] Motion detected at 2025-12-17 12:13:31.495348
+[2025-12-17 12:13:33.938143] Camera opened and frame captured.
+[2025-12-17 12:13:35.242334] YOLO: No person detected.
+[2025-12-17 12:13:35.245086] Camera released.
+[!] Motion detected at 2025-12-17 12:13:41.545991
+[2025-12-17 12:13:44.053418] Camera opened and frame captured.
+[2025-12-17 12:13:45.467282] YOLO: No person detected.
+[2025-12-17 12:13:45.469423] Camera released.
+[!] Motion detected at 2025-12-17 12:13:46.469845
+[2025-12-17 12:13:48.772707] Camera opened and frame captured.
+[2025-12-17 12:13:50.122983] YOLO: No person detected.
+[2025-12-17 12:13:50.130366] Camera released.
+[!] Motion detected at 2025-12-17 12:13:53.096247
+[2025-12-17 12:13:55.499785] Camera opened and frame captured.
+[2025-12-17 12:13:56.768198] YOLO: No person detected.
+[2025-12-17 12:13:56.770685] Camera released.
+[!] Motion detected at 2025-12-17 12:44:29.135805
+[2025-12-17 12:44:31.598891] Camera opened and frame captured.
+[2025-12-17 12:44:33.411227] YOLO: No person detected.
+[2025-12-17 12:44:33.416063] Camera released.
+[!] Motion detected at 2025-12-17 12:44:44.398797
+[2025-12-17 12:44:46.885184] Camera opened and frame captured.
+[2025-12-17 12:44:48.677777] YOLO: No person detected.
+[2025-12-17 12:44:48.681315] Camera released.
+[!] Motion detected at 2025-12-17 12:44:49.682117
+[2025-12-17 12:44:52.012530] Camera opened and frame captured.
+[2025-12-17 12:44:54.092369] YOLO: No person detected.
+[2025-12-17 12:44:54.095706] Camera released.
+[!] Motion detected at 2025-12-17 12:44:57.497623
+[2025-12-17 12:45:00.035036] Camera opened and frame captured.
+[2025-12-17 12:45:01.251953] YOLO: No person detected.
+[2025-12-17 12:45:01.254329] Camera released.
+[!] Motion detected at 2025-12-17 12:45:02.254821
+[2025-12-17 12:45:04.444074] Camera opened and frame captured.
+[2025-12-17 12:45:05.612183] YOLO: No person detected.
+[2025-12-17 12:45:05.614537] Camera released.
+[!] Motion detected at 2025-12-17 12:45:13.559110
+[2025-12-17 12:45:15.990267] Camera opened and frame captured.
+[2025-12-17 12:45:17.118577] YOLO: No person detected.
+[2025-12-17 12:45:17.120956] Camera released.
+[!] Motion detected at 2025-12-17 12:45:18.121718
+[2025-12-17 12:45:20.406227] Camera opened and frame captured.
+[2025-12-17 12:45:21.622906] YOLO: No person detected.
+[2025-12-17 12:45:21.625412] Camera released.
+[!] Motion detected at 2025-12-17 12:45:24.304821
+[2025-12-17 12:45:26.665564] Camera opened and frame captured.
+[2025-12-17 12:45:27.874563] YOLO: No person detected.
+[2025-12-17 12:45:27.876904] Camera released.
+[!] Motion detected at 2025-12-17 12:45:28.877487
+[2025-12-17 12:45:31.056309] Camera opened and frame captured.
+[2025-12-17 12:45:32.251869] YOLO: No person detected.
+[2025-12-17 12:45:32.254181] Camera released.
+[!] Motion detected at 2025-12-17 12:46:05.171829
+[2025-12-17 12:46:07.583110] Camera opened and frame captured.
+[2025-12-17 12:46:08.774996] YOLO: No person detected.
+[2025-12-17 12:46:08.777620] Camera released.
+[!] Motion detected at 2025-12-17 12:46:09.778369
+[2025-12-17 12:46:11.959168] Camera opened and frame captured.
+[2025-12-17 12:46:13.163944] YOLO: No person detected.
+[2025-12-17 12:46:13.166266] Camera released.
+[!] Motion detected at 2025-12-17 12:46:16.317497
+[2025-12-17 12:46:16.947546] [!] Failed to open camera.
+[2025-12-17 12:46:16.949878] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:16.950143] Camera released.
+[!] Motion detected at 2025-12-17 12:46:17.953406
+[2025-12-17 12:46:18.615977] [!] Failed to open camera.
+[2025-12-17 12:46:18.618309] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:18.618552] Camera released.
+[!] Motion detected at 2025-12-17 12:46:19.621893
+[2025-12-17 12:46:20.273275] [!] Failed to open camera.
+[2025-12-17 12:46:20.276225] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:20.276551] Camera released.
+[!] Motion detected at 2025-12-17 12:46:21.280215
+[2025-12-17 12:46:21.926734] [!] Failed to open camera.
+[2025-12-17 12:46:21.929218] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:21.929616] Camera released.
+[!] Motion detected at 2025-12-17 12:46:22.933400
+[2025-12-17 12:46:23.634937] [!] Failed to open camera.
+[2025-12-17 12:46:23.637625] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:23.638083] Camera released.
+[!] Motion detected at 2025-12-17 12:46:24.641195
+[2025-12-17 12:46:25.309951] [!] Failed to open camera.
+[2025-12-17 12:46:25.312272] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:25.312501] Camera released.
+[!] Motion detected at 2025-12-17 12:46:28.479040
+[2025-12-17 12:46:29.145337] [!] Failed to open camera.
+[2025-12-17 12:46:29.147710] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:29.148105] Camera released.
+[!] Motion detected at 2025-12-17 12:46:30.151333
+[2025-12-17 12:46:30.798677] [!] Failed to open camera.
+[2025-12-17 12:46:30.800997] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:30.801243] Camera released.
+[!] Motion detected at 2025-12-17 12:46:31.804136
+[2025-12-17 12:46:32.454750] [!] Failed to open camera.
+[2025-12-17 12:46:32.457020] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:32.457249] Camera released.
+[!] Motion detected at 2025-12-17 12:46:33.460156
+[2025-12-17 12:46:34.162472] [!] Failed to open camera.
+[2025-12-17 12:46:34.166073] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:34.166502] Camera released.
+[!] Motion detected at 2025-12-17 12:46:35.170274
+[2025-12-17 12:46:35.823354] [!] Failed to open camera.
+[2025-12-17 12:46:35.826251] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:35.826569] Camera released.
+[!] Motion detected at 2025-12-17 12:46:36.830323
+[2025-12-17 12:46:37.482814] [!] Failed to open camera.
+[2025-12-17 12:46:37.485364] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:37.485620] Camera released.
+[!] Motion detected at 2025-12-17 12:46:39.930512
+[2025-12-17 12:46:40.618967] [!] Failed to open camera.
+[2025-12-17 12:46:40.621560] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:40.621809] Camera released.
+[!] Motion detected at 2025-12-17 12:46:41.624730
+[2025-12-17 12:46:42.290910] [!] Failed to open camera.
+[2025-12-17 12:46:42.293480] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:42.293724] Camera released.
+[!] Motion detected at 2025-12-17 12:46:43.296626
+[2025-12-17 12:46:43.955514] [!] Failed to open camera.
+[2025-12-17 12:46:43.958091] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:43.958340] Camera released.
+[!] Motion detected at 2025-12-17 12:46:44.961462
+[2025-12-17 12:46:45.664768] [!] Failed to open camera.
+[2025-12-17 12:46:45.668262] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:45.668565] Camera released.
+[!] Motion detected at 2025-12-17 12:46:46.671568
+[2025-12-17 12:46:47.320658] [!] Failed to open camera.
+[2025-12-17 12:46:47.324244] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:47.324580] Camera released.
+[!] Motion detected at 2025-12-17 12:46:48.327779
+[2025-12-17 12:46:48.981533] [!] Failed to open camera.
+[2025-12-17 12:46:48.984039] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:48.984278] Camera released.
+[!] Motion detected at 2025-12-17 12:46:51.096107
+[2025-12-17 12:46:51.779701] [!] Failed to open camera.
+[2025-12-17 12:46:51.782009] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:51.782252] Camera released.
+[!] Motion detected at 2025-12-17 12:46:52.785408
+[2025-12-17 12:46:53.439954] [!] Failed to open camera.
+[2025-12-17 12:46:53.442299] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:53.442554] Camera released.
+[!] Motion detected at 2025-12-17 12:46:54.445525
+[2025-12-17 12:46:55.108031] [!] Failed to open camera.
+[2025-12-17 12:46:55.110350] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:55.110750] Camera released.
+[!] Motion detected at 2025-12-17 12:46:56.114097
+[2025-12-17 12:46:56.817556] [!] Failed to open camera.
+[2025-12-17 12:46:56.820180] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:56.820428] Camera released.
+[!] Motion detected at 2025-12-17 12:46:57.823383
+[2025-12-17 12:46:58.506404] [!] Failed to open camera.
+[2025-12-17 12:46:58.509053] [!] switching to cam 1 fail. 
+[2025-12-17 12:46:58.509305] Camera released.
+[!] Motion detected at 2025-12-17 12:46:59.512239
+[2025-12-17 12:47:00.169632] [!] Failed to open camera.
+[2025-12-17 12:47:00.171863] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:00.172078] Camera released.
+[!] Motion detected at 2025-12-17 12:47:02.160486
+[2025-12-17 12:47:02.862024] [!] Failed to open camera.
+[2025-12-17 12:47:02.864816] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:02.865069] Camera released.
+[!] Motion detected at 2025-12-17 12:47:03.868018
+[2025-12-17 12:47:04.526891] [!] Failed to open camera.
+[2025-12-17 12:47:04.529459] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:04.529705] Camera released.
+[!] Motion detected at 2025-12-17 12:47:05.532622
+[2025-12-17 12:47:06.183737] [!] Failed to open camera.
+[2025-12-17 12:47:06.186303] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:06.186545] Camera released.
+[!] Motion detected at 2025-12-17 12:47:07.189489
+[2025-12-17 12:47:07.893248] [!] Failed to open camera.
+[2025-12-17 12:47:07.896059] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:07.897157] Camera released.
+[!] Motion detected at 2025-12-17 12:47:08.900751
+[2025-12-17 12:47:09.547211] [!] Failed to open camera.
+[2025-12-17 12:47:09.550839] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:09.551421] Camera released.
+[!] Motion detected at 2025-12-17 12:47:10.554993
+[2025-12-17 12:47:11.199533] [!] Failed to open camera.
+[2025-12-17 12:47:11.202863] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:11.203106] Camera released.
+[!] Motion detected at 2025-12-17 12:47:13.011490
+[2025-12-17 12:47:13.704113] [!] Failed to open camera.
+[2025-12-17 12:47:13.707371] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:13.707621] Camera released.
+[!] Motion detected at 2025-12-17 12:47:14.710650
+[2025-12-17 12:47:15.371627] [!] Failed to open camera.
+[2025-12-17 12:47:15.374198] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:15.374436] Camera released.
+[!] Motion detected at 2025-12-17 12:47:16.377475
+[2025-12-17 12:47:17.034312] [!] Failed to open camera.
+[2025-12-17 12:47:17.036984] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:17.037428] Camera released.
+[!] Motion detected at 2025-12-17 12:47:18.040579
+[2025-12-17 12:47:18.746945] [!] Failed to open camera.
+[2025-12-17 12:47:18.749537] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:18.749777] Camera released.
+[!] Motion detected at 2025-12-17 12:47:19.752739
+[2025-12-17 12:47:20.403134] [!] Failed to open camera.
+[2025-12-17 12:47:20.405519] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:20.405766] Camera released.
+[!] Motion detected at 2025-12-17 12:47:21.411128
+[2025-12-17 12:47:22.054919] [!] Failed to open camera.
+[2025-12-17 12:47:22.057828] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:22.058147] Camera released.
+[!] Motion detected at 2025-12-17 12:47:24.378206
+[2025-12-17 12:47:25.052269] [!] Failed to open camera.
+[2025-12-17 12:47:25.054900] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:25.055144] Camera released.
+[!] Motion detected at 2025-12-17 12:47:26.058275
+[2025-12-17 12:47:26.755862] [!] Failed to open camera.
+[2025-12-17 12:47:26.758410] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:26.758701] Camera released.
+[!] Motion detected at 2025-12-17 12:47:27.762024
+[2025-12-17 12:47:28.450157] [!] Failed to open camera.
+[2025-12-17 12:47:28.453763] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:28.454696] Camera released.
+[!] Motion detected at 2025-12-17 12:47:29.458655
+[2025-12-17 12:47:30.206229] [!] Failed to open camera.
+[2025-12-17 12:47:30.209330] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:30.209608] Camera released.
+[!] Motion detected at 2025-12-17 12:47:31.212998
+[2025-12-17 12:47:31.870185] [!] Failed to open camera.
+[2025-12-17 12:47:31.872468] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:31.872839] Camera released.
+[!] Motion detected at 2025-12-17 12:47:32.876079
+[2025-12-17 12:47:33.599210] [!] Failed to open camera.
+[2025-12-17 12:47:33.602162] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:33.602557] Camera released.
+[!] Motion detected at 2025-12-17 12:47:35.448883
+[2025-12-17 12:47:36.155832] [!] Failed to open camera.
+[2025-12-17 12:47:36.158750] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:36.159550] Camera released.
+[!] Motion detected at 2025-12-17 12:47:37.163471
+[2025-12-17 12:47:37.818890] [!] Failed to open camera.
+[2025-12-17 12:47:37.821203] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:37.821460] Camera released.
+[!] Motion detected at 2025-12-17 12:47:38.825309
+[2025-12-17 12:47:39.483086] [!] Failed to open camera.
+[2025-12-17 12:47:39.485396] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:39.485765] Camera released.
+[!] Motion detected at 2025-12-17 12:47:40.490129
+[2025-12-17 12:47:41.266444] [!] Failed to open camera.
+[2025-12-17 12:47:41.269068] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:41.269515] Camera released.
+[!] Motion detected at 2025-12-17 12:47:42.273268
+[2025-12-17 12:47:42.942327] [!] Failed to open camera.
+[2025-12-17 12:47:42.945042] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:42.945633] Camera released.
+[!] Motion detected at 2025-12-17 12:47:43.950792
+[2025-12-17 12:47:44.606588] [!] Failed to open camera.
+[2025-12-17 12:47:44.608942] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:44.609402] Camera released.
+[!] Motion detected at 2025-12-17 12:47:49.337814
+[2025-12-17 12:47:50.041537] [!] Failed to open camera.
+[2025-12-17 12:47:50.043813] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:50.044295] Camera released.
+[!] Motion detected at 2025-12-17 12:47:51.048762
+[2025-12-17 12:47:51.706935] [!] Failed to open camera.
+[2025-12-17 12:47:51.709273] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:51.709840] Camera released.
+[!] Motion detected at 2025-12-17 12:47:52.713087
+[2025-12-17 12:47:53.468299] [!] Failed to open camera.
+[2025-12-17 12:47:53.471581] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:53.472182] Camera released.
+[!] Motion detected at 2025-12-17 12:47:54.479108
+[2025-12-17 12:47:55.179859] [!] Failed to open camera.
+[2025-12-17 12:47:55.182431] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:55.182794] Camera released.
+[!] Motion detected at 2025-12-17 12:47:56.187330
+[2025-12-17 12:47:56.837263] [!] Failed to open camera.
+[2025-12-17 12:47:56.839522] [!] switching to cam 1 fail. 
+[2025-12-17 12:47:56.840010] Camera released.
+[!] Motion detected at 2025-12-17 12:48:06.952022
+[2025-12-17 12:48:07.677444] [!] Failed to open camera.
+[2025-12-17 12:48:07.679992] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:07.680486] Camera released.
+[!] Motion detected at 2025-12-17 12:48:08.684304
+[2025-12-17 12:48:09.408841] [!] Failed to open camera.
+[2025-12-17 12:48:09.411249] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:09.411974] Camera released.
+[!] Motion detected at 2025-12-17 12:48:10.415273
+[2025-12-17 12:48:11.122753] [!] Failed to open camera.
+[2025-12-17 12:48:11.125125] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:11.125582] Camera released.
+[!] Motion detected at 2025-12-17 12:48:12.129846
+[2025-12-17 12:48:12.836439] [!] Failed to open camera.
+[2025-12-17 12:48:12.839004] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:12.845112] Camera released.
+[!] Motion detected at 2025-12-17 12:48:13.848435
+[2025-12-17 12:48:14.578475] [!] Failed to open camera.
+[2025-12-17 12:48:14.581350] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:14.583185] Camera released.
+[!] Motion detected at 2025-12-17 12:48:21.570808
+[2025-12-17 12:48:22.271676] [!] Failed to open camera.
+[2025-12-17 12:48:22.274008] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:22.274249] Camera released.
+[!] Motion detected at 2025-12-17 12:48:23.277303
+[2025-12-17 12:48:23.951071] [!] Failed to open camera.
+[2025-12-17 12:48:23.953602] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:23.954180] Camera released.
+[!] Motion detected at 2025-12-17 12:48:24.957673
+[2025-12-17 12:48:25.605274] [!] Failed to open camera.
+[2025-12-17 12:48:25.607559] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:25.607962] Camera released.
+[!] Motion detected at 2025-12-17 12:48:26.610956
+[2025-12-17 12:48:27.320809] [!] Failed to open camera.
+[2025-12-17 12:48:27.323106] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:27.323474] Camera released.
+[!] Motion detected at 2025-12-17 12:48:28.326563
+[2025-12-17 12:48:28.996015] [!] Failed to open camera.
+[2025-12-17 12:48:28.998320] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:28.998588] Camera released.
+[!] Motion detected at 2025-12-17 12:48:30.002004
+[2025-12-17 12:48:30.656917] [!] Failed to open camera.
+[2025-12-17 12:48:30.659245] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:30.659637] Camera released.
+[!] Motion detected at 2025-12-17 12:48:32.429831
+[2025-12-17 12:48:33.133012] [!] Failed to open camera.
+[2025-12-17 12:48:33.135973] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:33.136655] Camera released.
+[!] Motion detected at 2025-12-17 12:48:34.140767
+[2025-12-17 12:48:34.796293] [!] Failed to open camera.
+[2025-12-17 12:48:34.798897] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:34.800176] Camera released.
+[!] Motion detected at 2025-12-17 12:48:35.804438
+[2025-12-17 12:48:36.460278] [!] Failed to open camera.
+[2025-12-17 12:48:36.462705] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:36.463258] Camera released.
+[!] Motion detected at 2025-12-17 12:48:37.466707
+[2025-12-17 12:48:38.146646] [!] Failed to open camera.
+[2025-12-17 12:48:38.152429] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:38.153306] Camera released.
+[!] Motion detected at 2025-12-17 12:48:39.158873
+[2025-12-17 12:48:39.802344] [!] Failed to open camera.
+[2025-12-17 12:48:39.805763] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:39.806098] Camera released.
+[!] Motion detected at 2025-12-17 12:48:40.809881
+[2025-12-17 12:48:41.452873] [!] Failed to open camera.
+[2025-12-17 12:48:41.455190] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:41.455441] Camera released.
+[!] Motion detected at 2025-12-17 12:48:43.786268
+[2025-12-17 12:48:44.456376] [!] Failed to open camera.
+[2025-12-17 12:48:44.459573] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:44.460181] Camera released.
+[!] Motion detected at 2025-12-17 12:48:45.463947
+[2025-12-17 12:48:46.149677] [!] Failed to open camera.
+[2025-12-17 12:48:46.152611] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:46.153310] Camera released.
+[!] Motion detected at 2025-12-17 12:48:47.158479
+[2025-12-17 12:48:47.923698] [!] Failed to open camera.
+[2025-12-17 12:48:47.926704] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:47.926996] Camera released.
+[!] Motion detected at 2025-12-17 12:48:48.930255
+[2025-12-17 12:48:49.676528] [!] Failed to open camera.
+[2025-12-17 12:48:49.679179] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:49.679977] Camera released.
+[!] Motion detected at 2025-12-17 12:48:50.683683
+[2025-12-17 12:48:51.384958] [!] Failed to open camera.
+[2025-12-17 12:48:51.387308] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:51.387827] Camera released.
+[!] Motion detected at 2025-12-17 12:48:55.460021
+[2025-12-17 12:48:56.175388] [!] Failed to open camera.
+[2025-12-17 12:48:56.177764] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:56.178252] Camera released.
+[!] Motion detected at 2025-12-17 12:48:57.183454
+[2025-12-17 12:48:57.892811] [!] Failed to open camera.
+[2025-12-17 12:48:57.895125] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:57.895480] Camera released.
+[!] Motion detected at 2025-12-17 12:48:58.898884
+[2025-12-17 12:48:59.570603] [!] Failed to open camera.
+[2025-12-17 12:48:59.573231] [!] switching to cam 1 fail. 
+[2025-12-17 12:48:59.573543] Camera released.
+[!] Motion detected at 2025-12-17 12:49:00.577771
+[2025-12-17 12:49:01.256340] [!] Failed to open camera.
+[2025-12-17 12:49:01.259140] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:01.260836] Camera released.
+[!] Motion detected at 2025-12-17 12:49:02.264327
+[2025-12-17 12:49:02.908463] [!] Failed to open camera.
+[2025-12-17 12:49:02.911008] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:02.911270] Camera released.
+[!] Motion detected at 2025-12-17 12:49:03.915073
+[2025-12-17 12:49:04.561279] [!] Failed to open camera.
+[2025-12-17 12:49:04.563559] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:04.563814] Camera released.
+[!] Motion detected at 2025-12-17 12:49:07.728879
+[2025-12-17 12:49:08.414296] [!] Failed to open camera.
+[2025-12-17 12:49:08.416820] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:08.417131] Camera released.
+[!] Motion detected at 2025-12-17 12:49:09.420747
+[2025-12-17 12:49:10.067915] [!] Failed to open camera.
+[2025-12-17 12:49:10.070597] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:10.071128] Camera released.
+[!] Motion detected at 2025-12-17 12:49:11.075052
+[2025-12-17 12:49:11.722758] [!] Failed to open camera.
+[2025-12-17 12:49:11.725172] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:11.725598] Camera released.
+[!] Motion detected at 2025-12-17 12:49:12.728720
+[2025-12-17 12:49:13.387372] [!] Failed to open camera.
+[2025-12-17 12:49:13.389985] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:13.390249] Camera released.
+[!] Motion detected at 2025-12-17 12:49:14.393525
+[2025-12-17 12:49:15.098477] [!] Failed to open camera.
+[2025-12-17 12:49:15.100866] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:15.101580] Camera released.
+[!] Motion detected at 2025-12-17 12:49:16.105045
+[2025-12-17 12:49:16.844527] [!] Failed to open camera.
+[2025-12-17 12:49:16.847541] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:16.848123] Camera released.
+[!] Motion detected at 2025-12-17 12:49:24.115823
+[2025-12-17 12:49:24.809836] [!] Failed to open camera.
+[2025-12-17 12:49:24.812100] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:24.812623] Camera released.
+[!] Motion detected at 2025-12-17 12:49:25.817553
+[2025-12-17 12:49:26.467043] [!] Failed to open camera.
+[2025-12-17 12:49:26.469346] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:26.469776] Camera released.
+[!] Motion detected at 2025-12-17 12:49:27.472942
+[2025-12-17 12:49:28.136110] [!] Failed to open camera.
+[2025-12-17 12:49:28.138483] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:28.138855] Camera released.
+[!] Motion detected at 2025-12-17 12:49:29.142243
+[2025-12-17 12:49:29.797436] [!] Failed to open camera.
+[2025-12-17 12:49:29.799708] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:29.800058] Camera released.
+[!] Motion detected at 2025-12-17 12:49:30.803584
+[2025-12-17 12:49:31.455867] [!] Failed to open camera.
+[2025-12-17 12:49:31.459248] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:31.459973] Camera released.
+[!] Motion detected at 2025-12-17 12:49:32.464974
+[2025-12-17 12:49:33.170583] [!] Failed to open camera.
+[2025-12-17 12:49:33.172902] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:33.173200] Camera released.
+[!] Motion detected at 2025-12-17 12:49:34.974891
+[2025-12-17 12:49:35.635277] [!] Failed to open camera.
+[2025-12-17 12:49:35.637637] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:35.637898] Camera released.
+[!] Motion detected at 2025-12-17 12:49:36.641152
+[2025-12-17 12:49:37.306707] [!] Failed to open camera.
+[2025-12-17 12:49:37.309032] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:37.309283] Camera released.
+[!] Motion detected at 2025-12-17 12:49:38.317215
+[2025-12-17 12:49:38.999687] [!] Failed to open camera.
+[2025-12-17 12:49:39.002006] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:39.002497] Camera released.
+[!] Motion detected at 2025-12-17 12:49:40.005747
+[2025-12-17 12:49:40.659264] [!] Failed to open camera.
+[2025-12-17 12:49:40.661584] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:40.662005] Camera released.
+[!] Motion detected at 2025-12-17 12:49:41.665200
+[2025-12-17 12:49:42.330361] [!] Failed to open camera.
+[2025-12-17 12:49:42.332655] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:42.333166] Camera released.
+[!] Motion detected at 2025-12-17 12:49:43.336508
+[2025-12-17 12:49:44.038807] [!] Failed to open camera.
+[2025-12-17 12:49:44.041138] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:44.041404] Camera released.
+[!] Motion detected at 2025-12-17 12:49:48.145373
+[2025-12-17 12:49:48.807796] [!] Failed to open camera.
+[2025-12-17 12:49:48.810167] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:48.810423] Camera released.
+[!] Motion detected at 2025-12-17 12:49:49.816929
+[2025-12-17 12:49:50.508804] [!] Failed to open camera.
+[2025-12-17 12:49:50.511197] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:50.511670] Camera released.
+[!] Motion detected at 2025-12-17 12:49:51.515285
+[2025-12-17 12:49:52.160549] [!] Failed to open camera.
+[2025-12-17 12:49:52.162890] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:52.163288] Camera released.
+[!] Motion detected at 2025-12-17 12:49:53.166622
+[2025-12-17 12:49:53.794966] [!] Failed to open camera.
+[2025-12-17 12:49:53.797250] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:53.797675] Camera released.
+[!] Motion detected at 2025-12-17 12:49:54.800732
+[2025-12-17 12:49:55.441182] [!] Failed to open camera.
+[2025-12-17 12:49:55.446564] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:55.446973] Camera released.
+[!] Motion detected at 2025-12-17 12:49:56.452323
+[2025-12-17 12:49:57.121266] [!] Failed to open camera.
+[2025-12-17 12:49:57.124106] [!] switching to cam 1 fail. 
+[2025-12-17 12:49:57.124530] Camera released.
+[!] Motion detected at 2025-12-17 12:50:01.016456
+[2025-12-17 12:50:01.986632] [!] Failed to open camera.
+[2025-12-17 12:50:01.989222] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:01.989629] Camera released.
+[!] Motion detected at 2025-12-17 12:50:02.995453
+[2025-12-17 12:50:03.655988] [!] Failed to open camera.
+[2025-12-17 12:50:03.658597] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:03.659080] Camera released.
+[!] Motion detected at 2025-12-17 12:50:04.662335
+[2025-12-17 12:50:05.324490] [!] Failed to open camera.
+[2025-12-17 12:50:05.327061] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:05.327327] Camera released.
+[!] Motion detected at 2025-12-17 12:50:06.330360
+[2025-12-17 12:50:07.046712] [!] Failed to open camera.
+[2025-12-17 12:50:07.049266] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:07.049520] Camera released.
+[!] Motion detected at 2025-12-17 12:50:08.052690
+[2025-12-17 12:50:08.712001] [!] Failed to open camera.
+[2025-12-17 12:50:08.714590] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:08.714838] Camera released.
+[!] Motion detected at 2025-12-17 12:50:13.558996
+[2025-12-17 12:50:14.273074] [!] Failed to open camera.
+[2025-12-17 12:50:14.275533] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:14.275813] Camera released.
+[!] Motion detected at 2025-12-17 12:50:15.278991
+[2025-12-17 12:50:15.931699] [!] Failed to open camera.
+[2025-12-17 12:50:15.934001] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:15.934263] Camera released.
+[!] Motion detected at 2025-12-17 12:50:16.937283
+[2025-12-17 12:50:17.594388] [!] Failed to open camera.
+[2025-12-17 12:50:17.596639] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:17.597005] Camera released.
+[!] Motion detected at 2025-12-17 12:50:18.599938
+[2025-12-17 12:50:19.324627] [!] Failed to open camera.
+[2025-12-17 12:50:19.327058] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:19.327352] Camera released.
+[!] Motion detected at 2025-12-17 12:50:20.330413
+[2025-12-17 12:50:20.995152] [!] Failed to open camera.
+[2025-12-17 12:50:20.998072] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:20.998320] Camera released.
+[!] Motion detected at 2025-12-17 12:50:22.001365
+[2025-12-17 12:50:22.657920] [!] Failed to open camera.
+[2025-12-17 12:50:22.660195] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:22.660649] Camera released.
+[!] Motion detected at 2025-12-17 12:50:25.824737
+[2025-12-17 12:50:26.514954] [!] Failed to open camera.
+[2025-12-17 12:50:26.517341] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:26.517813] Camera released.
+[!] Motion detected at 2025-12-17 12:50:27.521014
+[2025-12-17 12:50:28.171434] [!] Failed to open camera.
+[2025-12-17 12:50:28.174288] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:28.174653] Camera released.
+[!] Motion detected at 2025-12-17 12:50:29.178683
+[2025-12-17 12:50:29.837181] [!] Failed to open camera.
+[2025-12-17 12:50:29.839987] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:29.840740] Camera released.
+[!] Motion detected at 2025-12-17 12:50:30.847187
+[2025-12-17 12:50:31.548058] [!] Failed to open camera.
+[2025-12-17 12:50:31.550487] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:31.551102] Camera released.
+[!] Motion detected at 2025-12-17 12:50:32.554363
+[2025-12-17 12:50:33.203937] [!] Failed to open camera.
+[2025-12-17 12:50:33.206237] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:33.206507] Camera released.
+[!] Motion detected at 2025-12-17 12:50:34.209639
+[2025-12-17 12:50:34.868035] [!] Failed to open camera.
+[2025-12-17 12:50:34.870337] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:34.872734] Camera released.
+[!] Motion detected at 2025-12-17 12:50:37.798815
+[2025-12-17 12:50:38.486071] [!] Failed to open camera.
+[2025-12-17 12:50:38.488350] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:38.488703] Camera released.
+[!] Motion detected at 2025-12-17 12:50:39.491856
+[2025-12-17 12:50:40.136608] [!] Failed to open camera.
+[2025-12-17 12:50:40.139156] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:40.139678] Camera released.
+[!] Motion detected at 2025-12-17 12:50:41.144120
+[2025-12-17 12:50:41.789675] [!] Failed to open camera.
+[2025-12-17 12:50:41.791928] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:41.792191] Camera released.
+[!] Motion detected at 2025-12-17 12:50:42.795492
+[2025-12-17 12:50:43.496475] [!] Failed to open camera.
+[2025-12-17 12:50:43.499736] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:43.500020] Camera released.
+[!] Motion detected at 2025-12-17 12:50:44.503075
+[2025-12-17 12:50:45.152036] [!] Failed to open camera.
+[2025-12-17 12:50:45.154679] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:45.155204] Camera released.
+[!] Motion detected at 2025-12-17 12:50:46.158648
+[2025-12-17 12:50:46.825533] [!] Failed to open camera.
+[2025-12-17 12:50:46.828566] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:46.829255] Camera released.
+[!] Motion detected at 2025-12-17 12:50:50.968718
+[2025-12-17 12:50:51.623300] [!] Failed to open camera.
+[2025-12-17 12:50:51.625595] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:51.625850] Camera released.
+[!] Motion detected at 2025-12-17 12:50:52.628973
+[2025-12-17 12:50:53.278311] [!] Failed to open camera.
+[2025-12-17 12:50:53.280984] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:53.281682] Camera released.
+[!] Motion detected at 2025-12-17 12:50:54.284949
+[2025-12-17 12:50:54.978798] [!] Failed to open camera.
+[2025-12-17 12:50:54.981994] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:54.982604] Camera released.
+[!] Motion detected at 2025-12-17 12:50:55.987349
+[2025-12-17 12:50:56.627930] [!] Failed to open camera.
+[2025-12-17 12:50:56.630228] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:56.630479] Camera released.
+[!] Motion detected at 2025-12-17 12:50:57.633731
+[2025-12-17 12:50:58.289430] [!] Failed to open camera.
+[2025-12-17 12:50:58.291697] [!] switching to cam 1 fail. 
+[2025-12-17 12:50:58.292097] Camera released.
+[!] Motion detected at 2025-12-17 12:50:59.295269
+[2025-12-17 12:50:59.992705] [!] Failed to open camera.
+[2025-12-17 12:51:00.002339] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:00.002827] Camera released.
+[!] Motion detected at 2025-12-17 12:51:06.541972
+[2025-12-17 12:51:07.196455] [!] Failed to open camera.
+[2025-12-17 12:51:07.198811] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:07.199159] Camera released.
+[!] Motion detected at 2025-12-17 12:51:08.204146
+[2025-12-17 12:51:08.854839] [!] Failed to open camera.
+[2025-12-17 12:51:08.858011] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:08.858391] Camera released.
+[!] Motion detected at 2025-12-17 12:51:09.863571
+[2025-12-17 12:51:10.512107] [!] Failed to open camera.
+[2025-12-17 12:51:10.514476] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:10.514849] Camera released.
+[!] Motion detected at 2025-12-17 12:51:11.518059
+[2025-12-17 12:51:12.232092] [!] Failed to open camera.
+[2025-12-17 12:51:12.234704] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:12.234972] Camera released.
+[!] Motion detected at 2025-12-17 12:51:13.238314
+[2025-12-17 12:51:13.895996] [!] Failed to open camera.
+[2025-12-17 12:51:13.899163] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:13.899622] Camera released.
+[!] Motion detected at 2025-12-17 12:51:14.903181
+[2025-12-17 12:51:15.556415] [!] Failed to open camera.
+[2025-12-17 12:51:15.558706] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:15.558951] Camera released.
+[!] Motion detected at 2025-12-17 12:51:24.157760
+[2025-12-17 12:51:24.847395] [!] Failed to open camera.
+[2025-12-17 12:51:24.849957] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:24.850200] Camera released.
+[!] Motion detected at 2025-12-17 12:51:25.853249
+[2025-12-17 12:51:26.510045] [!] Failed to open camera.
+[2025-12-17 12:51:26.512369] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:26.512615] Camera released.
+[!] Motion detected at 2025-12-17 12:51:27.515751
+[2025-12-17 12:51:28.159704] [!] Failed to open camera.
+[2025-12-17 12:51:28.162802] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:28.163140] Camera released.
+[!] Motion detected at 2025-12-17 12:51:29.166634
+[2025-12-17 12:51:29.867395] [!] Failed to open camera.
+[2025-12-17 12:51:29.870554] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:29.870912] Camera released.
+[!] Motion detected at 2025-12-17 12:51:30.874301
+[2025-12-17 12:51:31.528498] [!] Failed to open camera.
+[2025-12-17 12:51:31.530811] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:31.531212] Camera released.
+[!] Motion detected at 2025-12-17 12:51:32.534612
+[2025-12-17 12:51:33.187819] [!] Failed to open camera.
+[2025-12-17 12:51:33.190134] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:33.190390] Camera released.
+[!] Motion detected at 2025-12-17 12:51:35.011189
+[2025-12-17 12:51:35.710105] [!] Failed to open camera.
+[2025-12-17 12:51:35.712541] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:35.712985] Camera released.
+[!] Motion detected at 2025-12-17 12:51:36.717004
+[2025-12-17 12:51:37.384479] [!] Failed to open camera.
+[2025-12-17 12:51:37.387176] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:37.387685] Camera released.
+[!] Motion detected at 2025-12-17 12:51:38.392942
+[2025-12-17 12:51:39.051446] [!] Failed to open camera.
+[2025-12-17 12:51:39.054010] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:39.054469] Camera released.
+[!] Motion detected at 2025-12-17 12:51:40.057905
+[2025-12-17 12:51:40.758074] [!] Failed to open camera.
+[2025-12-17 12:51:40.760341] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:40.760696] Camera released.
+[!] Motion detected at 2025-12-17 12:51:41.763900
+[2025-12-17 12:51:42.420144] [!] Failed to open camera.
+[2025-12-17 12:51:42.422457] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:42.422713] Camera released.
+[!] Motion detected at 2025-12-17 12:51:43.425990
+[2025-12-17 12:51:44.081693] [!] Failed to open camera.
+[2025-12-17 12:51:44.083969] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:44.084383] Camera released.
+[!] Motion detected at 2025-12-17 12:51:46.467973
+[2025-12-17 12:51:47.163767] [!] Failed to open camera.
+[2025-12-17 12:51:47.166734] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:47.167321] Camera released.
+[!] Motion detected at 2025-12-17 12:51:48.170600
+[2025-12-17 12:51:48.816431] [!] Failed to open camera.
+[2025-12-17 12:51:48.818916] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:48.819190] Camera released.
+[!] Motion detected at 2025-12-17 12:51:49.822226
+[2025-12-17 12:51:50.478685] [!] Failed to open camera.
+[2025-12-17 12:51:50.480989] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:50.481450] Camera released.
+[!] Motion detected at 2025-12-17 12:51:51.484528
+[2025-12-17 12:51:52.183858] [!] Failed to open camera.
+[2025-12-17 12:51:52.186172] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:52.186660] Camera released.
+[!] Motion detected at 2025-12-17 12:51:53.190727
+[2025-12-17 12:51:53.846469] [!] Failed to open camera.
+[2025-12-17 12:51:53.848815] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:53.849255] Camera released.
+[!] Motion detected at 2025-12-17 12:51:54.852352
+[2025-12-17 12:51:55.502779] [!] Failed to open camera.
+[2025-12-17 12:51:55.505963] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:55.506302] Camera released.
+[!] Motion detected at 2025-12-17 12:51:57.321017
+[2025-12-17 12:51:58.004274] [!] Failed to open camera.
+[2025-12-17 12:51:58.006906] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:58.007580] Camera released.
+[!] Motion detected at 2025-12-17 12:51:59.011749
+[2025-12-17 12:51:59.652825] [!] Failed to open camera.
+[2025-12-17 12:51:59.655130] [!] switching to cam 1 fail. 
+[2025-12-17 12:51:59.655537] Camera released.
+[!] Motion detected at 2025-12-17 12:52:00.658786
+[2025-12-17 12:52:01.316098] [!] Failed to open camera.
+[2025-12-17 12:52:01.318552] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:01.318851] Camera released.
+[!] Motion detected at 2025-12-17 12:52:02.323975
+[2025-12-17 12:52:03.045825] [!] Failed to open camera.
+[2025-12-17 12:52:03.048361] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:03.048948] Camera released.
+[!] Motion detected at 2025-12-17 12:52:04.052216
+[2025-12-17 12:52:04.709584] [!] Failed to open camera.
+[2025-12-17 12:52:04.711856] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:04.712347] Camera released.
+[!] Motion detected at 2025-12-17 12:52:05.715717
+[2025-12-17 12:52:06.379377] [!] Failed to open camera.
+[2025-12-17 12:52:06.381658] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:06.382019] Camera released.
+[!] Motion detected at 2025-12-17 12:52:14.425437
+[2025-12-17 12:52:15.121378] [!] Failed to open camera.
+[2025-12-17 12:52:15.123664] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:15.123914] Camera released.
+[!] Motion detected at 2025-12-17 12:52:16.127017
+[2025-12-17 12:52:17.051013] [!] Failed to open camera.
+[2025-12-17 12:52:17.053306] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:17.053806] Camera released.
+[!] Motion detected at 2025-12-17 12:52:18.057241
+[2025-12-17 12:52:18.717855] [!] Failed to open camera.
+[2025-12-17 12:52:18.720121] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:18.720588] Camera released.
+[!] Motion detected at 2025-12-17 12:52:19.723758
+[2025-12-17 12:52:20.437254] [!] Failed to open camera.
+[2025-12-17 12:52:20.439519] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:20.439882] Camera released.
+[!] Motion detected at 2025-12-17 12:52:21.443321
+[2025-12-17 12:52:22.095285] [!] Failed to open camera.
+[2025-12-17 12:52:22.097833] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:22.098104] Camera released.
+[!] Motion detected at 2025-12-17 12:52:26.036158
+[2025-12-17 12:52:26.741746] [!] Failed to open camera.
+[2025-12-17 12:52:26.744370] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:26.744732] Camera released.
+[!] Motion detected at 2025-12-17 12:52:27.747709
+[2025-12-17 12:52:28.406845] [!] Failed to open camera.
+[2025-12-17 12:52:28.409153] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:28.409529] Camera released.
+[!] Motion detected at 2025-12-17 12:52:29.412473
+[2025-12-17 12:52:30.049135] [!] Failed to open camera.
+[2025-12-17 12:52:30.051436] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:30.051776] Camera released.
+[!] Motion detected at 2025-12-17 12:52:31.054900
+[2025-12-17 12:52:31.741063] [!] Failed to open camera.
+[2025-12-17 12:52:31.743339] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:31.743592] Camera released.
+[!] Motion detected at 2025-12-17 12:52:32.746558
+[2025-12-17 12:52:33.383942] [!] Failed to open camera.
+[2025-12-17 12:52:33.386263] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:33.386508] Camera released.
+[!] Motion detected at 2025-12-17 12:52:34.389565
+[2025-12-17 12:52:35.018249] [!] Failed to open camera.
+[2025-12-17 12:52:35.020512] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:35.020751] Camera released.
+[!] Motion detected at 2025-12-17 12:52:36.674762
+[2025-12-17 12:52:37.367973] [!] Failed to open camera.
+[2025-12-17 12:52:37.370285] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:37.370535] Camera released.
+[!] Motion detected at 2025-12-17 12:52:38.373650
+[2025-12-17 12:52:39.002723] [!] Failed to open camera.
+[2025-12-17 12:52:39.005035] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:39.005281] Camera released.
+[!] Motion detected at 2025-12-17 12:52:40.008279
+[2025-12-17 12:52:40.639502] [!] Failed to open camera.
+[2025-12-17 12:52:40.641807] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:40.642061] Camera released.
+[!] Motion detected at 2025-12-17 12:52:41.645125
+[2025-12-17 12:52:42.337642] [!] Failed to open camera.
+[2025-12-17 12:52:42.343244] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:42.343874] Camera released.
+[!] Motion detected at 2025-12-17 12:52:43.349883
+[2025-12-17 12:52:43.980999] [!] Failed to open camera.
+[2025-12-17 12:52:43.983292] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:43.983545] Camera released.
+[!] Motion detected at 2025-12-17 12:52:44.986617
+[2025-12-17 12:52:45.614840] [!] Failed to open camera.
+[2025-12-17 12:52:45.617159] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:45.617414] Camera released.
+[!] Motion detected at 2025-12-17 12:52:53.236303
+[2025-12-17 12:52:53.919627] [!] Failed to open camera.
+[2025-12-17 12:52:53.922816] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:53.923231] Camera released.
+[!] Motion detected at 2025-12-17 12:52:54.926339
+[2025-12-17 12:52:55.555930] [!] Failed to open camera.
+[2025-12-17 12:52:55.559134] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:55.559403] Camera released.
+[!] Motion detected at 2025-12-17 12:52:56.562460
+[2025-12-17 12:52:57.190995] [!] Failed to open camera.
+[2025-12-17 12:52:57.193553] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:57.193804] Camera released.
+[!] Motion detected at 2025-12-17 12:52:58.196832
+[2025-12-17 12:52:58.854353] [!] Failed to open camera.
+[2025-12-17 12:52:58.860508] [!] switching to cam 1 fail. 
+[2025-12-17 12:52:58.861054] Camera released.
+[!] Motion detected at 2025-12-17 12:52:59.866660
+[2025-12-17 12:53:00.499322] [!] Failed to open camera.
+[2025-12-17 12:53:00.501922] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:00.502178] Camera released.
+[!] Motion detected at 2025-12-17 12:53:01.505245
+[2025-12-17 12:53:02.132907] [!] Failed to open camera.
+[2025-12-17 12:53:02.135225] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:02.135474] Camera released.
+[!] Motion detected at 2025-12-17 12:53:15.311621
+[2025-12-17 12:53:16.005211] [!] Failed to open camera.
+[2025-12-17 12:53:16.007510] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:16.007759] Camera released.
+[!] Motion detected at 2025-12-17 12:53:17.010972
+[2025-12-17 12:53:17.638837] [!] Failed to open camera.
+[2025-12-17 12:53:17.641122] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:17.641374] Camera released.
+[!] Motion detected at 2025-12-17 12:53:18.644360
+[2025-12-17 12:53:19.280849] [!] Failed to open camera.
+[2025-12-17 12:53:19.283137] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:19.283374] Camera released.
+[!] Motion detected at 2025-12-17 12:53:20.286620
+[2025-12-17 12:53:20.919126] [!] Failed to open camera.
+[2025-12-17 12:53:20.921676] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:20.922021] Camera released.
+[!] Motion detected at 2025-12-17 12:53:21.925240
+[2025-12-17 12:53:22.591838] [!] Failed to open camera.
+[2025-12-17 12:53:22.594421] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:22.594678] Camera released.
+[!] Motion detected at 2025-12-17 12:53:23.597647
+[2025-12-17 12:53:24.227873] [!] Failed to open camera.
+[2025-12-17 12:53:24.230775] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:24.231285] Camera released.
+[!] Motion detected at 2025-12-17 12:53:27.557714
+[2025-12-17 12:53:28.259273] [!] Failed to open camera.
+[2025-12-17 12:53:28.261920] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:28.262386] Camera released.
+[!] Motion detected at 2025-12-17 12:53:29.265826
+[2025-12-17 12:53:29.898516] [!] Failed to open camera.
+[2025-12-17 12:53:29.900811] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:29.901214] Camera released.
+[!] Motion detected at 2025-12-17 12:53:30.904260
+[2025-12-17 12:53:31.534255] [!] Failed to open camera.
+[2025-12-17 12:53:31.536527] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:31.536946] Camera released.
+[!] Motion detected at 2025-12-17 12:53:32.540011
+[2025-12-17 12:53:33.166959] [!] Failed to open camera.
+[2025-12-17 12:53:33.169273] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:33.169673] Camera released.
+[!] Motion detected at 2025-12-17 12:53:34.172956
+[2025-12-17 12:53:34.876137] [!] Failed to open camera.
+[2025-12-17 12:53:34.878472] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:34.878731] Camera released.
+[!] Motion detected at 2025-12-17 12:53:35.882155
+[2025-12-17 12:53:36.510637] [!] Failed to open camera.
+[2025-12-17 12:53:36.512930] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:36.513343] Camera released.
+[!] Motion detected at 2025-12-17 12:53:40.496007
+[2025-12-17 12:53:41.183942] [!] Failed to open camera.
+[2025-12-17 12:53:41.186242] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:41.186504] Camera released.
+[!] Motion detected at 2025-12-17 12:53:42.189501
+[2025-12-17 12:53:42.817560] [!] Failed to open camera.
+[2025-12-17 12:53:42.819830] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:42.820306] Camera released.
+[!] Motion detected at 2025-12-17 12:53:43.823483
+[2025-12-17 12:53:44.459999] [!] Failed to open camera.
+[2025-12-17 12:53:44.462383] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:44.462638] Camera released.
+[!] Motion detected at 2025-12-17 12:53:45.465881
+[2025-12-17 12:53:46.093130] [!] Failed to open camera.
+[2025-12-17 12:53:46.095401] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:46.095823] Camera released.
+[!] Motion detected at 2025-12-17 12:53:47.099390
+[2025-12-17 12:53:47.789308] [!] Failed to open camera.
+[2025-12-17 12:53:47.791591] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:47.791833] Camera released.
+[!] Motion detected at 2025-12-17 12:53:48.795054
+[2025-12-17 12:53:49.427335] [!] Failed to open camera.
+[2025-12-17 12:53:49.429666] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:49.429924] Camera released.
+[!] Motion detected at 2025-12-17 12:53:51.530936
+[2025-12-17 12:53:52.162186] [!] Failed to open camera.
+[2025-12-17 12:53:52.164445] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:52.164688] Camera released.
+[!] Motion detected at 2025-12-17 12:53:53.168136
+[2025-12-17 12:53:53.846886] [!] Failed to open camera.
+[2025-12-17 12:53:53.849190] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:53.849437] Camera released.
+[!] Motion detected at 2025-12-17 12:53:54.852639
+[2025-12-17 12:53:55.483225] [!] Failed to open camera.
+[2025-12-17 12:53:55.485515] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:55.485770] Camera released.
+[!] Motion detected at 2025-12-17 12:53:56.488711
+[2025-12-17 12:53:57.116604] [!] Failed to open camera.
+[2025-12-17 12:53:57.118934] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:57.119334] Camera released.
+[!] Motion detected at 2025-12-17 12:53:58.122349
+[2025-12-17 12:53:58.770901] [!] Failed to open camera.
+[2025-12-17 12:53:58.776483] [!] switching to cam 1 fail. 
+[2025-12-17 12:53:58.777264] Camera released.
+[!] Motion detected at 2025-12-17 12:53:59.783144
+[2025-12-17 12:54:00.690794] [!] Failed to open camera.
+[2025-12-17 12:54:00.693095] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:00.693693] Camera released.
+[!] Motion detected at 2025-12-17 12:54:03.099079
+[2025-12-17 12:54:03.726770] [!] Failed to open camera.
+[2025-12-17 12:54:03.729064] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:03.729468] Camera released.
+[!] Motion detected at 2025-12-17 12:54:04.732484
+[2025-12-17 12:54:05.378551] [!] Failed to open camera.
+[2025-12-17 12:54:05.384548] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:05.385344] Camera released.
+[!] Motion detected at 2025-12-17 12:54:06.391188
+[2025-12-17 12:54:07.074902] [!] Failed to open camera.
+[2025-12-17 12:54:07.077507] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:07.077983] Camera released.
+[!] Motion detected at 2025-12-17 12:54:08.081226
+[2025-12-17 12:54:08.709071] [!] Failed to open camera.
+[2025-12-17 12:54:08.711512] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:08.711930] Camera released.
+[!] Motion detected at 2025-12-17 12:54:09.715012
+[2025-12-17 12:54:10.347693] [!] Failed to open camera.
+[2025-12-17 12:54:10.350276] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:10.350533] Camera released.
+[!] Motion detected at 2025-12-17 12:54:11.353498
+[2025-12-17 12:54:11.985806] [!] Failed to open camera.
+[2025-12-17 12:54:11.991673] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:11.992122] Camera released.
+[!] Motion detected at 2025-12-17 12:54:19.150668
+[2025-12-17 12:54:19.815953] [!] Failed to open camera.
+[2025-12-17 12:54:19.819118] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:19.819593] Camera released.
+[!] Motion detected at 2025-12-17 12:54:20.822790
+[2025-12-17 12:54:21.451439] [!] Failed to open camera.
+[2025-12-17 12:54:21.454025] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:21.454277] Camera released.
+[!] Motion detected at 2025-12-17 12:54:22.457404
+[2025-12-17 12:54:23.086143] [!] Failed to open camera.
+[2025-12-17 12:54:23.088682] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:23.089021] Camera released.
+[!] Motion detected at 2025-12-17 12:54:24.091957
+[2025-12-17 12:54:24.734629] [!] Failed to open camera.
+[2025-12-17 12:54:24.740423] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:24.740894] Camera released.
+[!] Motion detected at 2025-12-17 12:54:25.746781
+[2025-12-17 12:54:26.457665] [!] Failed to open camera.
+[2025-12-17 12:54:26.460265] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:26.460511] Camera released.
+[!] Motion detected at 2025-12-17 12:54:27.463450
+[2025-12-17 12:54:28.091383] [!] Failed to open camera.
+[2025-12-17 12:54:28.094009] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:28.094483] Camera released.
+[!] Motion detected at 2025-12-17 12:54:30.284350
+[2025-12-17 12:54:30.912829] [!] Failed to open camera.
+[2025-12-17 12:54:30.915164] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:30.915597] Camera released.
+[!] Motion detected at 2025-12-17 12:54:31.918837
+[2025-12-17 12:54:32.608339] [!] Failed to open camera.
+[2025-12-17 12:54:32.611593] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:32.611858] Camera released.
+[!] Motion detected at 2025-12-17 12:54:33.614851
+[2025-12-17 12:54:34.247394] [!] Failed to open camera.
+[2025-12-17 12:54:34.249961] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:34.250219] Camera released.
+[!] Motion detected at 2025-12-17 12:54:35.253306
+[2025-12-17 12:54:35.882963] [!] Failed to open camera.
+[2025-12-17 12:54:35.885508] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:35.885979] Camera released.
+[!] Motion detected at 2025-12-17 12:54:36.889377
+[2025-12-17 12:54:37.517978] [!] Failed to open camera.
+[2025-12-17 12:54:37.520513] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:37.520770] Camera released.
+[!] Motion detected at 2025-12-17 12:54:38.523884
+[2025-12-17 12:54:39.224142] [!] Failed to open camera.
+[2025-12-17 12:54:39.227172] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:39.227625] Camera released.
+[!] Motion detected at 2025-12-17 12:54:41.215863
+[2025-12-17 12:54:41.843830] [!] Failed to open camera.
+[2025-12-17 12:54:41.846405] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:41.846654] Camera released.
+[!] Motion detected at 2025-12-17 12:54:42.849659
+[2025-12-17 12:54:43.477117] [!] Failed to open camera.
+[2025-12-17 12:54:43.479420] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:43.479676] Camera released.
+[!] Motion detected at 2025-12-17 12:54:44.482828
+[2025-12-17 12:54:45.164669] [!] Failed to open camera.
+[2025-12-17 12:54:45.166978] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:45.167375] Camera released.
+[!] Motion detected at 2025-12-17 12:54:46.170369
+[2025-12-17 12:54:46.798338] [!] Failed to open camera.
+[2025-12-17 12:54:46.800607] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:46.800873] Camera released.
+[!] Motion detected at 2025-12-17 12:54:47.803895
+[2025-12-17 12:54:48.469994] [!] Failed to open camera.
+[2025-12-17 12:54:48.472285] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:48.472623] Camera released.
+[!] Motion detected at 2025-12-17 12:54:49.475584
+[2025-12-17 12:54:50.197148] [!] Failed to open camera.
+[2025-12-17 12:54:50.200585] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:50.201173] Camera released.
+[!] Motion detected at 2025-12-17 12:54:52.250455
+[2025-12-17 12:54:52.879035] [!] Failed to open camera.
+[2025-12-17 12:54:52.881584] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:52.881839] Camera released.
+[!] Motion detected at 2025-12-17 12:54:53.884871
+[2025-12-17 12:54:54.514535] [!] Failed to open camera.
+[2025-12-17 12:54:54.516847] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:54.517195] Camera released.
+[!] Motion detected at 2025-12-17 12:54:55.520309
+[2025-12-17 12:54:56.203697] [!] Failed to open camera.
+[2025-12-17 12:54:56.206005] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:56.206361] Camera released.
+[!] Motion detected at 2025-12-17 12:54:57.209602
+[2025-12-17 12:54:57.854922] [!] Failed to open camera.
+[2025-12-17 12:54:57.857624] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:57.859336] Camera released.
+[!] Motion detected at 2025-12-17 12:54:58.862669
+[2025-12-17 12:54:59.499087] [!] Failed to open camera.
+[2025-12-17 12:54:59.501489] [!] switching to cam 1 fail. 
+[2025-12-17 12:54:59.501743] Camera released.
+[!] Motion detected at 2025-12-17 12:55:00.504733
+[2025-12-17 12:55:01.198333] [!] Failed to open camera.
+[2025-12-17 12:55:01.200612] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:01.200983] Camera released.
+[!] Motion detected at 2025-12-17 12:55:05.496498
+[2025-12-17 12:55:06.162209] [!] Failed to open camera.
+[2025-12-17 12:55:06.165262] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:06.166151] Camera released.
+[!] Motion detected at 2025-12-17 12:55:07.172870
+[2025-12-17 12:55:07.879487] [!] Failed to open camera.
+[2025-12-17 12:55:07.881854] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:07.882270] Camera released.
+[!] Motion detected at 2025-12-17 12:55:08.885306
+[2025-12-17 12:55:09.516067] [!] Failed to open camera.
+[2025-12-17 12:55:09.518426] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:09.518713] Camera released.
+[!] Motion detected at 2025-12-17 12:55:10.522536
+[2025-12-17 12:55:11.150492] [!] Failed to open camera.
+[2025-12-17 12:55:11.153458] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:11.154054] Camera released.
+[!] Motion detected at 2025-12-17 12:55:12.159455
+[2025-12-17 12:55:12.847684] [!] Failed to open camera.
+[2025-12-17 12:55:12.850008] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:12.850270] Camera released.
+[!] Motion detected at 2025-12-17 12:55:13.853647
+[2025-12-17 12:55:14.481541] [!] Failed to open camera.
+[2025-12-17 12:55:14.483750] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:14.484152] Camera released.
+[!] Motion detected at 2025-12-17 12:55:17.841252
+[2025-12-17 12:55:18.535180] [!] Failed to open camera.
+[2025-12-17 12:55:18.537474] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:18.537739] Camera released.
+[!] Motion detected at 2025-12-17 12:55:19.540820
+[2025-12-17 12:55:20.170041] [!] Failed to open camera.
+[2025-12-17 12:55:20.172320] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:20.172721] Camera released.
+[!] Motion detected at 2025-12-17 12:55:21.175978
+[2025-12-17 12:55:21.803912] [!] Failed to open camera.
+[2025-12-17 12:55:21.806223] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:21.806524] Camera released.
+[!] Motion detected at 2025-12-17 12:55:22.809670
+[2025-12-17 12:55:23.437931] [!] Failed to open camera.
+[2025-12-17 12:55:23.440209] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:23.440607] Camera released.
+[!] Motion detected at 2025-12-17 12:55:24.444100
+[2025-12-17 12:55:25.139307] [!] Failed to open camera.
+[2025-12-17 12:55:25.141603] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:25.141853] Camera released.
+[!] Motion detected at 2025-12-17 12:55:26.145527
+[2025-12-17 12:55:26.791906] [!] Failed to open camera.
+[2025-12-17 12:55:26.794264] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:26.794625] Camera released.
+[!] Motion detected at 2025-12-17 12:55:30.077163
+[2025-12-17 12:55:30.775325] [!] Failed to open camera.
+[2025-12-17 12:55:30.778539] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:30.778808] Camera released.
+[!] Motion detected at 2025-12-17 12:55:31.783301
+[2025-12-17 12:55:32.411966] [!] Failed to open camera.
+[2025-12-17 12:55:32.414547] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:32.415017] Camera released.
+[!] Motion detected at 2025-12-17 12:55:33.418950
+[2025-12-17 12:55:34.047661] [!] Failed to open camera.
+[2025-12-17 12:55:34.050226] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:34.050489] Camera released.
+[!] Motion detected at 2025-12-17 12:55:35.053661
+[2025-12-17 12:55:35.706276] [!] Failed to open camera.
+[2025-12-17 12:55:35.711807] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:35.712254] Camera released.
+[!] Motion detected at 2025-12-17 12:55:36.718171
+[2025-12-17 12:55:37.397109] [!] Failed to open camera.
+[2025-12-17 12:55:37.399374] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:37.399765] Camera released.
+[!] Motion detected at 2025-12-17 12:55:38.402882
+[2025-12-17 12:55:39.030087] [!] Failed to open camera.
+[2025-12-17 12:55:39.032363] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:39.032760] Camera released.
+[!] Motion detected at 2025-12-17 12:55:56.387738
+[2025-12-17 12:55:57.054134] [!] Failed to open camera.
+[2025-12-17 12:55:57.056412] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:57.056854] Camera released.
+[!] Motion detected at 2025-12-17 12:55:58.060175
+[2025-12-17 12:55:58.687127] [!] Failed to open camera.
+[2025-12-17 12:55:58.689414] [!] switching to cam 1 fail. 
+[2025-12-17 12:55:58.689670] Camera released.
+[!] Motion detected at 2025-12-17 12:55:59.693243
+[2025-12-17 12:56:00.326015] [!] Failed to open camera.
+[2025-12-17 12:56:00.328822] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:00.329568] Camera released.
+[!] Motion detected at 2025-12-17 12:56:01.335219
+[2025-12-17 12:56:01.988431] [!] Failed to open camera.
+[2025-12-17 12:56:01.994039] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:01.994803] Camera released.
+[!] Motion detected at 2025-12-17 12:56:03.000598
+[2025-12-17 12:56:03.628478] [!] Failed to open camera.
+[2025-12-17 12:56:03.630789] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:03.631047] Camera released.
+[!] Motion detected at 2025-12-17 12:56:04.634767
+[2025-12-17 12:56:05.266236] [!] Failed to open camera.
+[2025-12-17 12:56:05.268500] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:05.268754] Camera released.
+[!] Motion detected at 2025-12-17 12:56:07.218331
+[2025-12-17 12:56:07.914956] [!] Failed to open camera.
+[2025-12-17 12:56:07.917259] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:07.917513] Camera released.
+[!] Motion detected at 2025-12-17 12:56:08.920965
+[2025-12-17 12:56:09.549665] [!] Failed to open camera.
+[2025-12-17 12:56:09.551957] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:09.552211] Camera released.
+[!] Motion detected at 2025-12-17 12:56:10.555492
+[2025-12-17 12:56:11.183001] [!] Failed to open camera.
+[2025-12-17 12:56:11.185294] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:11.185552] Camera released.
+[!] Motion detected at 2025-12-17 12:56:12.188691
+[2025-12-17 12:56:12.815800] [!] Failed to open camera.
+[2025-12-17 12:56:12.818143] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:12.818400] Camera released.
+[!] Motion detected at 2025-12-17 12:56:13.822063
+[2025-12-17 12:56:14.489670] [!] Failed to open camera.
+[2025-12-17 12:56:14.491935] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:14.492178] Camera released.
+[!] Motion detected at 2025-12-17 12:56:15.495328
+[2025-12-17 12:56:16.123248] [!] Failed to open camera.
+[2025-12-17 12:56:16.125543] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:16.125791] Camera released.
+[!] Motion detected at 2025-12-17 12:56:18.454818
+[2025-12-17 12:56:19.082699] [!] Failed to open camera.
+[2025-12-17 12:56:19.085004] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:19.085253] Camera released.
+[!] Motion detected at 2025-12-17 12:56:20.088892
+[2025-12-17 12:56:20.782324] [!] Failed to open camera.
+[2025-12-17 12:56:20.784607] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:20.784883] Camera released.
+[!] Motion detected at 2025-12-17 12:56:21.788759
+[2025-12-17 12:56:22.419412] [!] Failed to open camera.
+[2025-12-17 12:56:22.421711] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:22.421966] Camera released.
+[!] Motion detected at 2025-12-17 12:56:23.425253
+[2025-12-17 12:56:24.052593] [!] Failed to open camera.
+[2025-12-17 12:56:24.054921] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:24.055170] Camera released.
+[!] Motion detected at 2025-12-17 12:56:25.058474
+[2025-12-17 12:56:25.687568] [!] Failed to open camera.
+[2025-12-17 12:56:25.690848] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:25.691114] Camera released.
+[!] Motion detected at 2025-12-17 12:56:26.695620
+[2025-12-17 12:56:27.395846] [!] Failed to open camera.
+[2025-12-17 12:56:27.399062] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:27.399327] Camera released.
+[!] Motion detected at 2025-12-17 12:56:29.589321
+[2025-12-17 12:56:30.217100] [!] Failed to open camera.
+[2025-12-17 12:56:30.219394] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:30.219655] Camera released.
+[!] Motion detected at 2025-12-17 12:56:31.222901
+[2025-12-17 12:56:31.854547] [!] Failed to open camera.
+[2025-12-17 12:56:31.856841] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:31.857083] Camera released.
+[!] Motion detected at 2025-12-17 12:56:32.860400
+[2025-12-17 12:56:33.525968] [!] Failed to open camera.
+[2025-12-17 12:56:33.528244] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:33.528684] Camera released.
+[!] Motion detected at 2025-12-17 12:56:34.531607
+[2025-12-17 12:56:35.158452] [!] Failed to open camera.
+[2025-12-17 12:56:35.160873] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:35.161720] Camera released.
+[!] Motion detected at 2025-12-17 12:56:36.164949
+[2025-12-17 12:56:36.792494] [!] Failed to open camera.
+[2025-12-17 12:56:36.794820] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:36.795219] Camera released.
+[!] Motion detected at 2025-12-17 12:56:37.798581
+[2025-12-17 12:56:38.440577] [!] Failed to open camera.
+[2025-12-17 12:56:38.446320] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:38.446769] Camera released.
+[!] Motion detected at 2025-12-17 12:56:40.825657
+[2025-12-17 12:56:41.456404] [!] Failed to open camera.
+[2025-12-17 12:56:41.458724] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:41.458997] Camera released.
+[!] Motion detected at 2025-12-17 12:56:42.462190
+[2025-12-17 12:56:43.089776] [!] Failed to open camera.
+[2025-12-17 12:56:43.092080] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:43.092543] Camera released.
+[!] Motion detected at 2025-12-17 12:56:44.096381
+[2025-12-17 12:56:44.788157] [!] Failed to open camera.
+[2025-12-17 12:56:44.790460] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:44.790932] Camera released.
+[!] Motion detected at 2025-12-17 12:56:45.794621
+[2025-12-17 12:56:46.427078] [!] Failed to open camera.
+[2025-12-17 12:56:46.429395] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:46.429867] Camera released.
+[!] Motion detected at 2025-12-17 12:56:47.433244
+[2025-12-17 12:56:48.061503] [!] Failed to open camera.
+[2025-12-17 12:56:48.063800] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:48.064207] Camera released.
+[!] Motion detected at 2025-12-17 12:56:49.067667
+[2025-12-17 12:56:49.695358] [!] Failed to open camera.
+[2025-12-17 12:56:49.697666] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:49.698171] Camera released.
+[!] Motion detected at 2025-12-17 12:56:53.269318
+[2025-12-17 12:56:53.966869] [!] Failed to open camera.
+[2025-12-17 12:56:53.969229] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:53.969486] Camera released.
+[!] Motion detected at 2025-12-17 12:56:54.972742
+[2025-12-17 12:56:55.600224] [!] Failed to open camera.
+[2025-12-17 12:56:55.602527] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:55.602779] Camera released.
+[!] Motion detected at 2025-12-17 12:56:56.606373
+[2025-12-17 12:56:57.235632] [!] Failed to open camera.
+[2025-12-17 12:56:57.237971] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:57.238455] Camera released.
+[!] Motion detected at 2025-12-17 12:56:58.241827
+[2025-12-17 12:56:58.873699] [!] Failed to open camera.
+[2025-12-17 12:56:58.879325] [!] switching to cam 1 fail. 
+[2025-12-17 12:56:58.880062] Camera released.
+[!] Motion detected at 2025-12-17 12:56:59.886051
+[2025-12-17 12:57:00.513624] [!] Failed to open camera.
+[2025-12-17 12:57:00.515909] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:00.516318] Camera released.
+[!] Motion detected at 2025-12-17 12:57:01.519782
+[2025-12-17 12:57:02.146950] [!] Failed to open camera.
+[2025-12-17 12:57:02.149244] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:02.149654] Camera released.
+[!] Motion detected at 2025-12-17 12:57:05.609173
+[2025-12-17 12:57:06.299357] [!] Failed to open camera.
+[2025-12-17 12:57:06.301665] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:06.301921] Camera released.
+[!] Motion detected at 2025-12-17 12:57:07.305074
+[2025-12-17 12:57:07.952977] [!] Failed to open camera.
+[2025-12-17 12:57:07.955283] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:07.955529] Camera released.
+[!] Motion detected at 2025-12-17 12:57:08.958727
+[2025-12-17 12:57:09.626461] [!] Failed to open camera.
+[2025-12-17 12:57:09.628772] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:09.629044] Camera released.
+[!] Motion detected at 2025-12-17 12:57:10.632132
+[2025-12-17 12:57:11.319402] [!] Failed to open camera.
+[2025-12-17 12:57:11.322107] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:11.322741] Camera released.
+[!] Motion detected at 2025-12-17 12:57:12.326315
+[2025-12-17 12:57:12.954995] [!] Failed to open camera.
+[2025-12-17 12:57:12.957288] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:12.957753] Camera released.
+[!] Motion detected at 2025-12-17 12:57:13.960989
+[2025-12-17 12:57:14.589090] [!] Failed to open camera.
+[2025-12-17 12:57:14.591362] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:14.591777] Camera released.
+[!] Motion detected at 2025-12-17 12:57:17.453353
+[2025-12-17 12:57:18.130727] [!] Failed to open camera.
+[2025-12-17 12:57:18.133038] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:18.133291] Camera released.
+[!] Motion detected at 2025-12-17 12:57:19.137172
+[2025-12-17 12:57:19.773464] [!] Failed to open camera.
+[2025-12-17 12:57:19.775893] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:19.776160] Camera released.
+[!] Motion detected at 2025-12-17 12:57:20.781071
+[2025-12-17 12:57:21.451382] [!] Failed to open camera.
+[2025-12-17 12:57:21.453755] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:21.454026] Camera released.
+[!] Motion detected at 2025-12-17 12:57:22.457303
+[2025-12-17 12:57:23.140957] [!] Failed to open camera.
+[2025-12-17 12:57:23.143245] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:23.143719] Camera released.
+[!] Motion detected at 2025-12-17 12:57:24.147296
+[2025-12-17 12:57:24.775902] [!] Failed to open camera.
+[2025-12-17 12:57:24.778464] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:24.778717] Camera released.
+[!] Motion detected at 2025-12-17 12:57:25.781883
+[2025-12-17 12:57:26.418121] [!] Failed to open camera.
+[2025-12-17 12:57:26.420670] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:26.420997] Camera released.
+[!] Motion detected at 2025-12-17 12:57:29.912169
+[2025-12-17 12:57:30.655382] [!] Failed to open camera.
+[2025-12-17 12:57:30.658168] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:30.658696] Camera released.
+[!] Motion detected at 2025-12-17 12:57:31.664090
+[2025-12-17 12:57:32.296121] [!] Failed to open camera.
+[2025-12-17 12:57:32.298435] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:32.299106] Camera released.
+[!] Motion detected at 2025-12-17 12:57:33.302788
+[2025-12-17 12:57:33.935112] [!] Failed to open camera.
+[2025-12-17 12:57:33.937486] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:33.938009] Camera released.
+[!] Motion detected at 2025-12-17 12:57:34.941484
+[2025-12-17 12:57:35.588294] [!] Failed to open camera.
+[2025-12-17 12:57:35.594478] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:35.595057] Camera released.
+[!] Motion detected at 2025-12-17 12:57:36.602311
+[2025-12-17 12:57:37.283234] [!] Failed to open camera.
+[2025-12-17 12:57:37.285775] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:37.286024] Camera released.
+[!] Motion detected at 2025-12-17 12:57:38.289275
+[2025-12-17 12:57:38.922505] [!] Failed to open camera.
+[2025-12-17 12:57:38.925053] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:38.925302] Camera released.
+[!] Motion detected at 2025-12-17 12:57:43.056675
+[2025-12-17 12:57:43.747905] [!] Failed to open camera.
+[2025-12-17 12:57:43.750475] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:43.750874] Camera released.
+[!] Motion detected at 2025-12-17 12:57:44.753981
+[2025-12-17 12:57:45.387048] [!] Failed to open camera.
+[2025-12-17 12:57:45.389656] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:45.389914] Camera released.
+[!] Motion detected at 2025-12-17 12:57:46.393153
+[2025-12-17 12:57:47.020833] [!] Failed to open camera.
+[2025-12-17 12:57:47.023330] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:47.023758] Camera released.
+[!] Motion detected at 2025-12-17 12:57:48.026982
+[2025-12-17 12:57:48.655028] [!] Failed to open camera.
+[2025-12-17 12:57:48.657565] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:48.657819] Camera released.
+[!] Motion detected at 2025-12-17 12:57:49.661062
+[2025-12-17 12:57:50.363592] [!] Failed to open camera.
+[2025-12-17 12:57:50.366753] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:50.367255] Camera released.
+[!] Motion detected at 2025-12-17 12:57:51.370624
+[2025-12-17 12:57:51.999745] [!] Failed to open camera.
+[2025-12-17 12:57:52.002332] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:52.002592] Camera released.
+[!] Motion detected at 2025-12-17 12:57:54.996117
+[2025-12-17 12:57:55.689207] [!] Failed to open camera.
+[2025-12-17 12:57:55.691707] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:55.691962] Camera released.
+[!] Motion detected at 2025-12-17 12:57:56.695132
+[2025-12-17 12:57:57.328507] [!] Failed to open camera.
+[2025-12-17 12:57:57.331772] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:57.332267] Camera released.
+[!] Motion detected at 2025-12-17 12:57:58.335710
+[2025-12-17 12:57:58.963605] [!] Failed to open camera.
+[2025-12-17 12:57:58.966795] [!] switching to cam 1 fail. 
+[2025-12-17 12:57:58.967057] Camera released.
+[!] Motion detected at 2025-12-17 12:57:59.970536
+[2025-12-17 12:58:00.599100] [!] Failed to open camera.
+[2025-12-17 12:58:00.601675] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:00.601931] Camera released.
+[!] Motion detected at 2025-12-17 12:58:01.605618
+[2025-12-17 12:58:02.303767] [!] Failed to open camera.
+[2025-12-17 12:58:02.306330] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:02.306577] Camera released.
+[!] Motion detected at 2025-12-17 12:58:03.310326
+[2025-12-17 12:58:03.939119] [!] Failed to open camera.
+[2025-12-17 12:58:03.941684] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:03.941946] Camera released.
+[!] Motion detected at 2025-12-17 12:58:06.839690
+[2025-12-17 12:58:07.531382] [!] Failed to open camera.
+[2025-12-17 12:58:07.533702] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:07.533968] Camera released.
+[!] Motion detected at 2025-12-17 12:58:08.537168
+[2025-12-17 12:58:09.405822] [!] Failed to open camera.
+[2025-12-17 12:58:09.408092] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:09.408338] Camera released.
+[!] Motion detected at 2025-12-17 12:58:10.411429
+[2025-12-17 12:58:11.039433] [!] Failed to open camera.
+[2025-12-17 12:58:11.042068] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:11.042318] Camera released.
+[!] Motion detected at 2025-12-17 12:58:12.045561
+[2025-12-17 12:58:12.736981] [!] Failed to open camera.
+[2025-12-17 12:58:12.739254] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:12.739495] Camera released.
+[!] Motion detected at 2025-12-17 12:58:13.742821
+[2025-12-17 12:58:14.392746] [!] Failed to open camera.
+[2025-12-17 12:58:14.395759] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:14.396364] Camera released.
+[!] Motion detected at 2025-12-17 12:58:18.378568
+[2025-12-17 12:58:19.030676] [!] Failed to open camera.
+[2025-12-17 12:58:19.033528] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:19.034773] Camera released.
+[!] Motion detected at 2025-12-17 12:58:20.038982
+[2025-12-17 12:58:20.704135] [!] Failed to open camera.
+[2025-12-17 12:58:20.706444] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:20.706704] Camera released.
+[!] Motion detected at 2025-12-17 12:58:21.710467
+[2025-12-17 12:58:22.363656] [!] Failed to open camera.
+[2025-12-17 12:58:22.366958] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:22.367277] Camera released.
+[!] Motion detected at 2025-12-17 12:58:23.370861
+[2025-12-17 12:58:24.083426] [!] Failed to open camera.
+[2025-12-17 12:58:24.086029] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:24.086371] Camera released.
+[!] Motion detected at 2025-12-17 12:58:25.089806
+[2025-12-17 12:58:25.751453] [!] Failed to open camera.
+[2025-12-17 12:58:25.754186] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:25.754465] Camera released.
+[!] Motion detected at 2025-12-17 12:58:26.757689
+[2025-12-17 12:58:27.408031] [!] Failed to open camera.
+[2025-12-17 12:58:27.410711] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:27.411186] Camera released.
+[!] Motion detected at 2025-12-17 12:58:41.820058
+[2025-12-17 12:58:42.469577] [!] Failed to open camera.
+[2025-12-17 12:58:42.472589] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:42.473288] Camera released.
+[!] Motion detected at 2025-12-17 12:58:43.480059
+[2025-12-17 12:58:44.158214] [!] Failed to open camera.
+[2025-12-17 12:58:44.161182] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:44.161628] Camera released.
+[!] Motion detected at 2025-12-17 12:58:45.169626
+[2025-12-17 12:58:45.841668] [!] Failed to open camera.
+[2025-12-17 12:58:45.844247] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:45.844657] Camera released.
+[!] Motion detected at 2025-12-17 12:58:46.848381
+[2025-12-17 12:58:47.532875] [!] Failed to open camera.
+[2025-12-17 12:58:47.535412] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:47.535711] Camera released.
+[!] Motion detected at 2025-12-17 12:58:48.539167
+[2025-12-17 12:58:49.203052] [!] Failed to open camera.
+[2025-12-17 12:58:49.205873] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:49.206369] Camera released.
+[!] Motion detected at 2025-12-17 12:58:50.209957
+[2025-12-17 12:58:50.876388] [!] Failed to open camera.
+[2025-12-17 12:58:50.879214] [!] switching to cam 1 fail. 
+[2025-12-17 12:58:50.879692] Camera released.
+[!] Motion detected at 2025-12-17 12:59:18.987254
+[2025-12-17 12:59:19.695454] [!] Failed to open camera.
+[2025-12-17 12:59:19.698205] [!] switching to cam 1 fail. 
+[2025-12-17 12:59:19.698465] Camera released.
+[!] Motion detected at 2025-12-17 12:59:20.701890
+[2025-12-17 12:59:21.359554] [!] Failed to open camera.
+[2025-12-17 12:59:21.362818] [!] switching to cam 1 fail. 
+[2025-12-17 12:59:21.363233] Camera released.
+[!] Motion detected at 2025-12-17 12:59:22.367167
+[2025-12-17 12:59:23.019102] [!] Failed to open camera.
+[2025-12-17 12:59:23.021778] [!] switching to cam 1 fail. 
+[2025-12-17 12:59:23.022052] Camera released.
+[!] Motion detected at 2025-12-17 12:59:24.025220
+[2025-12-17 12:59:24.736182] [!] Failed to open camera.
+[2025-12-17 12:59:24.741251] [!] switching to cam 1 fail. 
+[2025-12-17 12:59:24.742113] Camera released.
+[!] Motion detected at 2025-12-17 12:59:25.746188
+[2025-12-17 12:59:26.413388] [!] Failed to open camera.
+[2025-12-17 12:59:26.415679] [!] switching to cam 1 fail. 
+[2025-12-17 12:59:26.416425] Camera released.
+[!] Motion detected at 2025-12-17 12:59:27.421085
+[2025-12-17 12:59:28.085653] [!] Failed to open camera.
+[2025-12-17 12:59:28.088001] [!] switching to cam 1 fail. 
+[2025-12-17 12:59:28.088257] Camera released.
+[!] Motion detected at 2025-12-17 13:02:30.062336
+[2025-12-17 13:02:30.738421] [!] Failed to open camera.
+[2025-12-17 13:02:30.740967] [!] switching to cam 1 fail. 
+[2025-12-17 13:02:30.741233] Camera released.
+[!] Motion detected at 2025-12-17 13:02:31.744341
+[2025-12-17 13:02:32.375182] [!] Failed to open camera.
+[2025-12-17 13:02:32.377732] [!] switching to cam 1 fail. 
+[2025-12-17 13:02:32.378001] Camera released.
+[!] Motion detected at 2025-12-17 13:02:33.381161
+[2025-12-17 13:02:34.011867] [!] Failed to open camera.
+[2025-12-17 13:02:34.014474] [!] switching to cam 1 fail. 
+[2025-12-17 13:02:34.014743] Camera released.
+[!] Motion detected at 2025-12-17 13:02:35.018131
+[2025-12-17 13:02:35.664277] [!] Failed to open camera.
+[2025-12-17 13:02:35.669895] [!] switching to cam 1 fail. 
+[2025-12-17 13:02:35.670926] Camera released.
+[!] Motion detected at 2025-12-17 13:02:36.677998
+[2025-12-17 13:02:37.319283] [!] Failed to open camera.
+[2025-12-17 13:02:37.321597] [!] switching to cam 1 fail. 
+[2025-12-17 13:02:37.321854] Camera released.
+[!] Motion detected at 2025-12-17 13:02:38.325303
+[2025-12-17 13:02:38.953092] [!] Failed to open camera.
+[2025-12-17 13:02:38.955368] [!] switching to cam 1 fail. 
+[2025-12-17 13:02:38.955836] Camera released.
+[!] Motion detected at 2025-12-17 13:05:11.404692
+[2025-12-17 13:05:12.087476] [!] Failed to open camera.
+[2025-12-17 13:05:12.090649] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:12.090926] Camera released.
+[!] Motion detected at 2025-12-17 13:05:13.094093
+[2025-12-17 13:05:13.723145] [!] Failed to open camera.
+[2025-12-17 13:05:13.725692] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:13.726160] Camera released.
+[!] Motion detected at 2025-12-17 13:05:14.730074
+[2025-12-17 13:05:15.368249] [!] Failed to open camera.
+[2025-12-17 13:05:15.370588] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:15.370844] Camera released.
+[!] Motion detected at 2025-12-17 13:05:16.374263
+[2025-12-17 13:05:17.017212] [!] Failed to open camera.
+[2025-12-17 13:05:17.023044] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:17.023945] Camera released.
+[!] Motion detected at 2025-12-17 13:05:18.030439
+[2025-12-17 13:05:18.714978] [!] Failed to open camera.
+[2025-12-17 13:05:18.717351] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:18.717621] Camera released.
+[!] Motion detected at 2025-12-17 13:05:19.720754
+[2025-12-17 13:05:20.356073] [!] Failed to open camera.
+[2025-12-17 13:05:20.358443] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:20.358780] Camera released.
+[!] Motion detected at 2025-12-17 13:05:49.845589
+[2025-12-17 13:05:50.575098] [!] Failed to open camera.
+[2025-12-17 13:05:50.577392] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:50.577645] Camera released.
+[!] Motion detected at 2025-12-17 13:05:51.580709
+[2025-12-17 13:05:52.212458] [!] Failed to open camera.
+[2025-12-17 13:05:52.214785] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:52.215286] Camera released.
+[!] Motion detected at 2025-12-17 13:05:53.218406
+[2025-12-17 13:05:53.850232] [!] Failed to open camera.
+[2025-12-17 13:05:53.852531] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:53.853041] Camera released.
+[!] Motion detected at 2025-12-17 13:05:54.856359
+[2025-12-17 13:05:55.487585] [!] Failed to open camera.
+[2025-12-17 13:05:55.489911] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:55.490588] Camera released.
+[!] Motion detected at 2025-12-17 13:05:56.494048
+[2025-12-17 13:05:57.162030] [!] Failed to open camera.
+[2025-12-17 13:05:57.164327] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:57.164810] Camera released.
+[!] Motion detected at 2025-12-17 13:05:58.167977
+[2025-12-17 13:05:58.796999] [!] Failed to open camera.
+[2025-12-17 13:05:58.799288] [!] switching to cam 1 fail. 
+[2025-12-17 13:05:58.799768] Camera released.
+[!] Motion detected at 2025-12-17 13:06:28.980749
+[2025-12-17 13:06:29.676933] [!] Failed to open camera.
+[2025-12-17 13:06:29.679232] [!] switching to cam 1 fail. 
+[2025-12-17 13:06:29.679640] Camera released.
+[!] Motion detected at 2025-12-17 13:06:30.682845
+[2025-12-17 13:06:31.315544] [!] Failed to open camera.
+[2025-12-17 13:06:31.317863] [!] switching to cam 1 fail. 
+[2025-12-17 13:06:31.318122] Camera released.
+[!] Motion detected at 2025-12-17 13:06:32.321198
+[2025-12-17 13:06:32.950527] [!] Failed to open camera.
+[2025-12-17 13:06:32.952826] [!] switching to cam 1 fail. 
+[2025-12-17 13:06:32.953241] Camera released.
+[!] Motion detected at 2025-12-17 13:06:33.956369
+[2025-12-17 13:06:34.588386] [!] Failed to open camera.
+[2025-12-17 13:06:34.594030] [!] switching to cam 1 fail. 
+[2025-12-17 13:06:34.594930] Camera released.
+[!] Motion detected at 2025-12-17 13:06:35.601533
+[2025-12-17 13:06:36.295925] [!] Failed to open camera.
+[2025-12-17 13:06:36.298262] [!] switching to cam 1 fail. 
+[2025-12-17 13:06:36.298523] Camera released.
+[!] Motion detected at 2025-12-17 13:06:37.301965
+[2025-12-17 13:06:37.931548] [!] Failed to open camera.
+[2025-12-17 13:06:37.933869] [!] switching to cam 1 fail. 
+[2025-12-17 13:06:37.934139] Camera released.
+[!] Motion detected at 2025-12-17 13:06:53.855770
+[2025-12-17 13:06:54.547533] [!] Failed to open camera.
+[2025-12-17 13:06:54.549852] [!] switching to cam 1 fail. 
+[2025-12-17 13:06:54.550114] Camera released.
+[!] Motion detected at 2025-12-17 13:06:55.553897
+[2025-12-17 13:06:56.182315] [!] Failed to open camera.
+[2025-12-17 13:06:56.184601] [!] switching to cam 1 fail. 
+[2025-12-17 13:06:56.185093] Camera released.
+[!] Motion detected at 2025-12-17 13:06:57.188347
+[2025-12-17 13:06:57.818235] [!] Failed to open camera.
+[2025-12-17 13:06:57.820510] [!] switching to cam 1 fail. 
+[2025-12-17 13:06:57.820919] Camera released.
+[!] Motion detected at 2025-12-17 13:06:58.824031
+[2025-12-17 13:06:59.452619] [!] Failed to open camera.
+[2025-12-17 13:06:59.454964] [!] switching to cam 1 fail. 
+[2025-12-17 13:06:59.455372] Camera released.
+[!] Motion detected at 2025-12-17 13:07:00.458671
+[2025-12-17 13:07:01.148219] [!] Failed to open camera.
+[2025-12-17 13:07:01.150549] [!] switching to cam 1 fail. 
+[2025-12-17 13:07:01.150797] Camera released.
+[!] Motion detected at 2025-12-17 13:07:02.153927
+[2025-12-17 13:07:02.781941] [!] Failed to open camera.
+[2025-12-17 13:07:02.784264] [!] switching to cam 1 fail. 
+[2025-12-17 13:07:02.784677] Camera released.
+[!] Motion detected at 2025-12-17 13:07:40.302159
+[2025-12-17 13:07:40.979662] [!] Failed to open camera.
+[2025-12-17 13:07:40.981973] [!] switching to cam 1 fail. 
+[2025-12-17 13:07:40.982222] Camera released.
+[!] Motion detected at 2025-12-17 13:07:41.985431
+[2025-12-17 13:07:42.613198] [!] Failed to open camera.
+[2025-12-17 13:07:42.615513] [!] switching to cam 1 fail. 
+[2025-12-17 13:07:42.615968] Camera released.
+[!] Motion detected at 2025-12-17 13:07:43.619933
+[2025-12-17 13:07:44.255671] [!] Failed to open camera.
+[2025-12-17 13:07:44.257977] [!] switching to cam 1 fail. 
+[2025-12-17 13:07:44.258447] Camera released.
+[!] Motion detected at 2025-12-17 13:07:45.262067
+[2025-12-17 13:07:45.916596] [!] Failed to open camera.
+[2025-12-17 13:07:45.922290] [!] switching to cam 1 fail. 
+[2025-12-17 13:07:45.922728] Camera released.
+[!] Motion detected at 2025-12-17 13:07:46.928517
+[2025-12-17 13:07:47.558915] [!] Failed to open camera.
+[2025-12-17 13:07:47.561228] [!] switching to cam 1 fail. 
+[2025-12-17 13:07:47.561485] Camera released.
+[!] Motion detected at 2025-12-17 13:07:48.565456
+[2025-12-17 13:07:49.193324] [!] Failed to open camera.
+[2025-12-17 13:07:49.195622] [!] switching to cam 1 fail. 
+[2025-12-17 13:07:49.195869] Camera released.
+[!] Motion detected at 2025-12-17 13:09:13.417218
+[2025-12-17 13:09:14.083282] [!] Failed to open camera.
+[2025-12-17 13:09:14.085600] [!] switching to cam 1 fail. 
+[2025-12-17 13:09:14.085847] Camera released.
+[!] Motion detected at 2025-12-17 13:09:15.088931
+[2025-12-17 13:09:15.717478] [!] Failed to open camera.
+[2025-12-17 13:09:15.719778] [!] switching to cam 1 fail. 
+[2025-12-17 13:09:15.720092] Camera released.
+[!] Motion detected at 2025-12-17 13:09:16.723244
+[2025-12-17 13:09:17.598003] [!] Failed to open camera.
+[2025-12-17 13:09:17.600281] [!] switching to cam 1 fail. 
+[2025-12-17 13:09:17.600523] Camera released.
+[!] Motion detected at 2025-12-17 13:09:18.603701
+[2025-12-17 13:09:19.286023] [!] Failed to open camera.
+[2025-12-17 13:09:19.288298] [!] switching to cam 1 fail. 
+[2025-12-17 13:09:19.288659] Camera released.
+[!] Motion detected at 2025-12-17 13:09:20.293268
+[2025-12-17 13:09:20.920741] [!] Failed to open camera.
+[2025-12-17 13:09:20.923060] [!] switching to cam 1 fail. 
+[2025-12-17 13:09:20.923746] Camera released.
+[!] Motion detected at 2025-12-17 13:09:21.926987
+[2025-12-17 13:09:22.555110] [!] Failed to open camera.
+[2025-12-17 13:09:22.557473] [!] switching to cam 1 fail. 
+[2025-12-17 13:09:22.557932] Camera released.
+[!] Motion detected at 2025-12-17 13:13:39.695555
+[2025-12-17 13:13:40.395195] [!] Failed to open camera.
+[2025-12-17 13:13:40.397497] [!] switching to cam 1 fail. 
+[2025-12-17 13:13:40.397918] Camera released.
+[!] Motion detected at 2025-12-17 13:13:41.401687
+[2025-12-17 13:13:42.030620] [!] Failed to open camera.
+[2025-12-17 13:13:42.032949] [!] switching to cam 1 fail. 
+[2025-12-17 13:13:42.033364] Camera released.
+[!] Motion detected at 2025-12-17 13:13:43.036554
+[2025-12-17 13:13:43.664310] [!] Failed to open camera.
+[2025-12-17 13:13:43.666599] [!] switching to cam 1 fail. 
+[2025-12-17 13:13:43.667086] Camera released.
+[!] Motion detected at 2025-12-17 13:13:44.670672
+[2025-12-17 13:13:45.304273] [!] Failed to open camera.
+[2025-12-17 13:13:45.306573] [!] switching to cam 1 fail. 
+[2025-12-17 13:13:45.306832] Camera released.
+[!] Motion detected at 2025-12-17 13:13:46.310190
+[2025-12-17 13:13:47.011302] [!] Failed to open camera.
+[2025-12-17 13:13:47.013609] [!] switching to cam 1 fail. 
+[2025-12-17 13:13:47.014097] Camera released.
+[!] Motion detected at 2025-12-17 13:13:48.017512
+[2025-12-17 13:13:48.646393] [!] Failed to open camera.
+[2025-12-17 13:13:48.648647] [!] switching to cam 1 fail. 
+[2025-12-17 13:13:48.649087] Camera released.
+[!] Motion detected at 2025-12-17 13:13:51.633305
+[2025-12-17 13:13:52.328327] [!] Failed to open camera.
+[2025-12-17 13:13:52.330629] [!] switching to cam 1 fail. 
+[2025-12-17 13:13:52.330884] Camera released.
+[!] Motion detected at 2025-12-17 13:13:53.334135
+[2025-12-17 13:13:53.966520] [!] Failed to open camera.
+[2025-12-17 13:13:53.968799] [!] switching to cam 1 fail. 
+[2025-12-17 13:13:53.969054] Camera released.
+[!] Motion detected at 2025-12-17 13:13:54.972217
+[2025-12-17 13:13:55.603990] [!] Failed to open camera.
+[2025-12-17 13:13:55.606285] [!] switching to cam 1 fail. 
+[2025-12-17 13:13:55.606534] Camera released.
+[!] Motion detected at 2025-12-17 13:13:56.609741
+[2025-12-17 13:13:57.242233] [!] Failed to open camera.
+[2025-12-17 13:13:57.244501] [!] switching to cam 1 fail. 
+[2025-12-17 13:13:57.244891] Camera released.
+[!] Motion detected at 2025-12-17 13:13:58.248833
+[2025-12-17 13:13:58.944201] [!] Failed to open camera.
+[2025-12-17 13:13:58.946493] [!] switching to cam 1 fail. 
+[2025-12-17 13:13:58.946742] Camera released.
+[!] Motion detected at 2025-12-17 13:13:59.950042
+[2025-12-17 13:14:00.578037] [!] Failed to open camera.
+[2025-12-17 13:14:00.580309] [!] switching to cam 1 fail. 
+[2025-12-17 13:14:00.580553] Camera released.
+[!] Motion detected at 2025-12-17 13:17:10.220663
+[2025-12-17 13:17:10.852669] [!] Failed to open camera.
+[2025-12-17 13:17:10.854967] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:10.855220] Camera released.
+[!] Motion detected at 2025-12-17 13:17:11.858342
+[2025-12-17 13:17:12.486754] [!] Failed to open camera.
+[2025-12-17 13:17:12.489331] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:12.489579] Camera released.
+[!] Motion detected at 2025-12-17 13:17:13.492652
+[2025-12-17 13:17:14.120722] [!] Failed to open camera.
+[2025-12-17 13:17:14.123226] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:14.123619] Camera released.
+[!] Motion detected at 2025-12-17 13:17:15.126812
+[2025-12-17 13:17:15.811963] [!] Failed to open camera.
+[2025-12-17 13:17:15.814545] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:15.814783] Camera released.
+[!] Motion detected at 2025-12-17 13:17:16.818045
+[2025-12-17 13:17:17.450990] [!] Failed to open camera.
+[2025-12-17 13:17:17.453556] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:17.453886] Camera released.
+[!] Motion detected at 2025-12-17 13:17:18.456979
+[2025-12-17 13:17:19.085961] [!] Failed to open camera.
+[2025-12-17 13:17:19.088486] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:19.088739] Camera released.
+[!] Motion detected at 2025-12-17 13:17:21.050423
+[2025-12-17 13:17:21.735314] [!] Failed to open camera.
+[2025-12-17 13:17:21.737842] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:21.738100] Camera released.
+[!] Motion detected at 2025-12-17 13:17:22.741467
+[2025-12-17 13:17:23.383419] [!] Failed to open camera.
+[2025-12-17 13:17:23.386005] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:23.386259] Camera released.
+[!] Motion detected at 2025-12-17 13:17:24.390054
+[2025-12-17 13:17:25.027729] [!] Failed to open camera.
+[2025-12-17 13:17:25.030285] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:25.030545] Camera released.
+[!] Motion detected at 2025-12-17 13:17:26.033666
+[2025-12-17 13:17:26.702509] [!] Failed to open camera.
+[2025-12-17 13:17:26.708074] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:26.708806] Camera released.
+[!] Motion detected at 2025-12-17 13:17:27.716131
+[2025-12-17 13:17:28.351434] [!] Failed to open camera.
+[2025-12-17 13:17:28.353857] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:28.354113] Camera released.
+[!] Motion detected at 2025-12-17 13:17:29.357277
+[2025-12-17 13:17:29.994689] [!] Failed to open camera.
+[2025-12-17 13:17:29.996980] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:29.997235] Camera released.
+[!] Motion detected at 2025-12-17 13:17:32.082491
+[2025-12-17 13:17:32.764416] [!] Failed to open camera.
+[2025-12-17 13:17:32.766768] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:32.767026] Camera released.
+[!] Motion detected at 2025-12-17 13:17:33.770935
+[2025-12-17 13:17:34.400962] [!] Failed to open camera.
+[2025-12-17 13:17:34.403233] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:34.403466] Camera released.
+[!] Motion detected at 2025-12-17 13:17:35.406576
+[2025-12-17 13:17:36.035372] [!] Failed to open camera.
+[2025-12-17 13:17:36.037755] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:36.038007] Camera released.
+[!] Motion detected at 2025-12-17 13:17:37.041817
+[2025-12-17 13:17:37.690884] [!] Failed to open camera.
+[2025-12-17 13:17:37.696459] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:37.696919] Camera released.
+[!] Motion detected at 2025-12-17 13:17:38.703582
+[2025-12-17 13:17:39.382044] [!] Failed to open camera.
+[2025-12-17 13:17:39.384315] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:39.384555] Camera released.
+[!] Motion detected at 2025-12-17 13:17:40.387727
+[2025-12-17 13:17:41.016671] [!] Failed to open camera.
+[2025-12-17 13:17:41.018982] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:41.019230] Camera released.
+[!] Motion detected at 2025-12-17 13:17:59.267529
+[2025-12-17 13:17:59.935796] [!] Failed to open camera.
+[2025-12-17 13:17:59.938102] [!] switching to cam 1 fail. 
+[2025-12-17 13:17:59.938357] Camera released.
+[!] Motion detected at 2025-12-17 13:18:00.941548
+[2025-12-17 13:18:01.569930] [!] Failed to open camera.
+[2025-12-17 13:18:01.572217] [!] switching to cam 1 fail. 
+[2025-12-17 13:18:01.572468] Camera released.
+[!] Motion detected at 2025-12-17 13:18:02.576001
+[2025-12-17 13:18:03.209238] [!] Failed to open camera.
+[2025-12-17 13:18:03.211510] [!] switching to cam 1 fail. 
+[2025-12-17 13:18:03.211751] Camera released.
+[!] Motion detected at 2025-12-17 13:18:04.215033
+[2025-12-17 13:18:04.873809] [!] Failed to open camera.
+[2025-12-17 13:18:04.879387] [!] switching to cam 1 fail. 
+[2025-12-17 13:18:04.879821] Camera released.
+[!] Motion detected at 2025-12-17 13:18:05.886342
+[2025-12-17 13:18:06.527024] [!] Failed to open camera.
+[2025-12-17 13:18:06.529320] [!] switching to cam 1 fail. 
+[2025-12-17 13:18:06.529567] Camera released.
+[!] Motion detected at 2025-12-17 13:18:07.532673
+[2025-12-17 13:18:08.160939] [!] Failed to open camera.
+[2025-12-17 13:18:08.163213] [!] switching to cam 1 fail. 
+[2025-12-17 13:18:08.163451] Camera released.
+[!] Motion detected at 2025-12-17 13:18:18.826959
+[2025-12-17 13:18:19.523257] [!] Failed to open camera.
+[2025-12-17 13:18:19.526444] [!] switching to cam 1 fail. 
+[2025-12-17 13:18:19.526708] Camera released.
+[!] Motion detected at 2025-12-17 13:18:20.529819
+[2025-12-17 13:18:21.158979] [!] Failed to open camera.
+[2025-12-17 13:18:21.161576] [!] switching to cam 1 fail. 
+[2025-12-17 13:18:21.161829] Camera released.
+[!] Motion detected at 2025-12-17 13:18:22.165107
+[2025-12-17 13:18:22.792202] [!] Failed to open camera.
+[2025-12-17 13:18:22.794685] [!] switching to cam 1 fail. 
+[2025-12-17 13:18:22.794947] Camera released.
+[!] Motion detected at 2025-12-17 13:18:23.798035
+[2025-12-17 13:18:24.427127] [!] Failed to open camera.
+[2025-12-17 13:18:24.429667] [!] switching to cam 1 fail. 
+[2025-12-17 13:18:24.429923] Camera released.
+[!] Motion detected at 2025-12-17 13:18:25.433098
+[2025-12-17 13:18:26.107915] [!] Failed to open camera.
+[2025-12-17 13:18:26.110481] [!] switching to cam 1 fail. 
+[2025-12-17 13:18:26.110736] Camera released.
+[!] Motion detected at 2025-12-17 13:18:27.114509
+[2025-12-17 13:18:27.987202] [!] Failed to open camera.
+[2025-12-17 13:18:27.989740] [!] switching to cam 1 fail. 
+[2025-12-17 13:18:27.989987] Camera released.
+[!] Motion detected at 2025-12-17 13:20:26.659396
+[2025-12-17 13:20:27.296162] [!] Failed to open camera.
+[2025-12-17 13:20:27.298489] [!] switching to cam 1 fail. 
+[2025-12-17 13:20:27.298980] Camera released.
+[!] Motion detected at 2025-12-17 13:20:28.302242
+[2025-12-17 13:20:28.935359] [!] Failed to open camera.
+[2025-12-17 13:20:28.937666] [!] switching to cam 1 fail. 
+[2025-12-17 13:20:28.938148] Camera released.
+[!] Motion detected at 2025-12-17 13:20:29.941581
+[2025-12-17 13:20:30.569728] [!] Failed to open camera.
+[2025-12-17 13:20:30.572088] [!] switching to cam 1 fail. 
+[2025-12-17 13:20:30.572506] Camera released.
+[!] Motion detected at 2025-12-17 13:20:31.576384
+[2025-12-17 13:20:32.254187] [!] Failed to open camera.
+[2025-12-17 13:20:32.256464] [!] switching to cam 1 fail. 
+[2025-12-17 13:20:32.256722] Camera released.
+[!] Motion detected at 2025-12-17 13:20:33.259903
+[2025-12-17 13:20:33.892203] [!] Failed to open camera.
+[2025-12-17 13:20:33.894501] [!] switching to cam 1 fail. 
+[2025-12-17 13:20:33.894754] Camera released.
+[!] Motion detected at 2025-12-17 13:20:34.897872
+[2025-12-17 13:20:35.526776] [!] Failed to open camera.
+[2025-12-17 13:20:35.529088] [!] switching to cam 1 fail. 
+[2025-12-17 13:20:35.529355] Camera released.
+[!] Motion detected at 2025-12-17 13:25:39.386838
+[2025-12-17 13:25:40.080554] [!] Failed to open camera.
+[2025-12-17 13:25:40.083865] [!] switching to cam 1 fail. 
+[2025-12-17 13:25:40.084137] Camera released.
+[!] Motion detected at 2025-12-17 13:25:41.087494
+[2025-12-17 13:25:41.715888] [!] Failed to open camera.
+[2025-12-17 13:25:41.719057] [!] switching to cam 1 fail. 
+[2025-12-17 13:25:41.719319] Camera released.
+[!] Motion detected at 2025-12-17 13:25:42.722480
+[2025-12-17 13:25:43.353206] [!] Failed to open camera.
+[2025-12-17 13:25:43.355441] [!] switching to cam 1 fail. 
+[2025-12-17 13:25:43.355669] Camera released.
+[!] Motion detected at 2025-12-17 13:25:44.358846
+[2025-12-17 13:25:44.987282] [!] Failed to open camera.
+[2025-12-17 13:25:44.990221] [!] switching to cam 1 fail. 
+[2025-12-17 13:25:44.990695] Camera released.
+[!] Motion detected at 2025-12-17 13:25:45.997102
+[2025-12-17 13:25:46.690132] [!] Failed to open camera.
+[2025-12-17 13:25:46.692409] [!] switching to cam 1 fail. 
+[2025-12-17 13:25:46.692659] Camera released.
+[!] Motion detected at 2025-12-17 13:25:47.696347
+[2025-12-17 13:25:48.330536] [!] Failed to open camera.
+[2025-12-17 13:25:48.332824] [!] switching to cam 1 fail. 
+[2025-12-17 13:25:48.333315] Camera released.
+[!] Motion detected at 2025-12-17 13:25:53.633095
+[2025-12-17 13:25:54.323849] [!] Failed to open camera.
+[2025-12-17 13:25:54.326167] [!] switching to cam 1 fail. 
+[2025-12-17 13:25:54.326636] Camera released.
+[!] Motion detected at 2025-12-17 13:25:55.330738
+[2025-12-17 13:25:55.959726] [!] Failed to open camera.
+[2025-12-17 13:25:55.962020] [!] switching to cam 1 fail. 
+[2025-12-17 13:25:55.962488] Camera released.
+[!] Motion detected at 2025-12-17 13:25:56.965785
+[2025-12-17 13:25:57.594292] [!] Failed to open camera.
+[2025-12-17 13:25:57.596576] [!] switching to cam 1 fail. 
+[2025-12-17 13:25:57.597063] Camera released.
+[!] Motion detected at 2025-12-17 13:25:58.600321
+[2025-12-17 13:25:59.239928] [!] Failed to open camera.
+[2025-12-17 13:25:59.246163] [!] switching to cam 1 fail. 
+[2025-12-17 13:25:59.246588] Camera released.
+[!] Motion detected at 2025-12-17 13:26:00.254123
+[2025-12-17 13:26:00.935771] [!] Failed to open camera.
+[2025-12-17 13:26:00.938076] [!] switching to cam 1 fail. 
+[2025-12-17 13:26:00.938325] Camera released.
+[!] Motion detected at 2025-12-17 13:26:01.941444
+[2025-12-17 13:26:02.570237] [!] Failed to open camera.
+[2025-12-17 13:26:02.572520] [!] switching to cam 1 fail. 
+[2025-12-17 13:26:02.572955] Camera released.
+                                                                                                                                                                                                                   [!] Motion detected at 2026-01-30 14:12:35.287522
+[2026-01-30 14:12:51.163107] Camera opened and frame captured.
+[2026-01-30 14:12:52.915404] YOLO: No person detected.
+[2026-01-30 14:12:52.926405] Camera released.
+[!] Motion detected at 2026-01-30 14:12:53.928418
+[2026-01-30 14:12:56.211516] Camera opened and frame captured.
+[2026-01-30 14:12:57.433725] YOLO: No person detected.
+[2026-01-30 14:12:57.436652] Camera released.
+[!] Motion detected at 2026-01-30 14:12:58.437426
+[2026-01-30 14:13:00.724765] Camera opened and frame captured.
+[2026-01-30 14:13:01.916730] YOLO: No person detected.
+[2026-01-30 14:13:01.919203] Camera released.
+[!] Motion detected at 2026-01-30 14:13:47.866481
+[2026-01-30 14:13:50.394395] Camera opened and frame captured.
+[2026-01-30 14:13:51.679762] YOLO: No person detected.
+[2026-01-30 14:13:51.683022] Camera released.
+[!] Motion detected at 2026-01-30 14:13:52.684162
+[2026-01-30 14:13:54.869551] Camera opened and frame captured.
+[2026-01-30 14:13:56.208448] YOLO: No person detected.
+[2026-01-30 14:13:56.227230] Camera released.
+[!] Motion detected at 2026-01-30 14:19:31.329008
+[2026-01-30 14:19:33.841383] Camera opened and frame captured.
+[2026-01-30 14:19:36.515616] YOLO: No person detected.
+[2026-01-30 14:19:36.525445] Camera released.
+[!] Motion detected at 2026-01-30 14:19:37.525954
+[2026-01-30 14:19:39.740983] Camera opened and frame captured.
+[2026-01-30 14:19:41.230304] YOLO: No person detected.
+[2026-01-30 14:19:41.233481] Camera released.
+[!] Motion detected at 2026-01-30 14:19:52.742707
+[2026-01-30 14:19:55.159058] Camera opened and frame captured.
+[2026-01-30 14:19:56.529645] YOLO: No person detected.
+[2026-01-30 14:19:56.531963] Camera released.
+[!] Motion detected at 2026-01-30 14:19:57.532716
+[2026-01-30 14:20:00.020767] Camera opened and frame captured.
+[2026-01-30 14:20:01.493601] YOLO: No person detected.
+[2026-01-30 14:20:01.497426] Camera released.
+[!] Motion detected at 2026-01-30 14:20:10.327649
+[2026-01-30 14:20:12.590972] Camera opened and frame captured.
+[2026-01-30 14:20:14.292494] YOLO: No person detected.
+[2026-01-30 14:20:14.293875] Camera released.
+[!] Motion detected at 2026-01-30 14:20:15.294592
+[2026-01-30 14:20:15.970752] [!] Failed to open camera.
+[2026-01-30 14:20:17.516765] Camera opened and frame captured.
+[2026-01-30 14:20:18.899624] YOLO: No person detected.
+[2026-01-30 14:20:18.902825] Camera released.
+[!] Motion detected at 2026-01-30 14:21:17.791234
+[2026-01-30 14:21:18.914970] [!] Failed to open camera.
+[2026-01-30 14:21:20.461534] Camera opened and frame captured.
+[2026-01-30 14:21:21.593991] YOLO: No person detected.
+[2026-01-30 14:21:21.616144] Camera released.
+[!] Motion detected at 2026-01-30 14:21:22.616748
+[2026-01-30 14:21:23.248950] [!] Failed to open camera.
+[2026-01-30 14:21:24.896374] Camera opened and frame captured.
+[2026-01-30 14:21:26.091642] YOLO: No person detected.
+[2026-01-30 14:21:26.094282] Camera released.
+[!] Motion detected at 2026-01-30 14:21:38.693200
+[2026-01-30 14:21:39.578874] [!] Failed to open camera.
+[2026-01-30 14:21:41.129901] Camera opened and frame captured.
+[2026-01-30 14:21:42.281767] YOLO: No person detected.
+[2026-01-30 14:21:42.284623] Camera released.
+[!] Motion detected at 2026-01-30 14:21:43.285080
+[2026-01-30 14:21:43.921491] [!] Failed to open camera.
+[2026-01-30 14:21:45.468899] Camera opened and frame captured.
+[2026-01-30 14:21:46.666521] YOLO: No person detected.
+[2026-01-30 14:21:46.669191] Camera released.
+[!] Motion detected at 2026-01-30 14:21:54.853119
+[2026-01-30 14:21:55.747731] [!] Failed to open camera.
+[2026-01-30 14:21:57.294898] Camera opened and frame captured.
+[2026-01-30 14:21:58.428116] YOLO: No person detected.
+[2026-01-30 14:21:58.449584] Camera released.
+[!] Motion detected at 2026-01-30 14:21:59.450114
+[2026-01-30 14:22:00.081920] [!] Failed to open camera.
+[2026-01-30 14:22:01.627642] Camera opened and frame captured.
+[2026-01-30 14:22:02.812035] YOLO: No person detected.
+[2026-01-30 14:22:02.816858] Camera released.
+[!] Motion detected at 2026-01-30 14:25:16.674974
+[2026-01-30 14:25:17.558789] [!] Failed to open camera.
+[2026-01-30 14:25:19.207411] Camera opened and frame captured.
+20260130_142520 - YOLO detected person
+  Image saved to: /home/pi/detections/person_20260130_142520.jpg
+  Metadata saved to: /home/pi/metadata/person_20260130_142520.json
+  URL saved as: http://127.0.0.1:5000/detections/person_20260130_142520.jpg
+[2026-01-30 14:25:20.625555] Camera released.
+[!] Motion detected at 2026-01-30 14:25:21.627504
+[2026-01-30 14:25:22.273018] [!] Failed to open camera.
+[2026-01-30 14:25:23.829118] Camera opened and frame captured.
+20260130_142525 - YOLO detected person
+  Image saved to: /home/pi/detections/person_20260130_142525.jpg
+  Metadata saved to: /home/pi/metadata/person_20260130_142525.json
+  URL saved as: http://127.0.0.1:5000/detections/person_20260130_142525.jpg
+[2026-01-30 14:25:25.284523] Camera released.
+[!] Motion detected at 2026-01-30 14:29:02.778386
+[2026-01-30 14:29:03.666858] [!] Failed to open camera.
+[2026-01-30 14:29:04.617559] Camera opened and frame captured.
+[2026-01-30 14:29:05.932520] YOLO: No person detected.
+[2026-01-30 14:29:05.934012] Camera released.
+[!] Motion detected at 2026-01-30 14:29:06.934665
+[2026-01-30 14:29:09.102296] Camera opened and frame captured.
+[2026-01-30 14:29:10.307730] YOLO: No person detected.
+[2026-01-30 14:29:10.310326] Camera released.
+[!] Motion detected at 2026-01-30 14:29:14.231574
+[2026-01-30 14:29:16.483946] Camera opened and frame captured.
+[2026-01-30 14:29:17.641813] YOLO: No person detected.
+[2026-01-30 14:29:17.644485] Camera released.
+[!] Motion detected at 2026-01-30 14:29:18.644964
+[2026-01-30 14:29:20.826475] Camera opened and frame captured.
+[2026-01-30 14:29:22.011136] YOLO: No person detected.
+[2026-01-30 14:29:22.013600] Camera released.
+[!] Motion detected at 2026-01-30 14:29:43.962672
+[2026-01-30 14:29:46.494219] Camera opened and frame captured.
+[2026-01-30 14:29:47.649604] YOLO: No person detected.
+[2026-01-30 14:29:47.652038] Camera released.
+[!] Motion detected at 2026-01-30 14:29:48.652525
+[2026-01-30 14:29:50.829816] Camera opened and frame captured.
+[2026-01-30 14:29:52.079363] YOLO: No person detected.
+[2026-01-30 14:29:52.083728] Camera released.
+[!] Motion detected at 2026-01-30 14:29:55.202096
+[2026-01-30 14:29:57.679732] Camera opened and frame captured.
+[2026-01-30 14:29:58.899107] YOLO: No person detected.
+[2026-01-30 14:29:58.901925] Camera released.
+[!] Motion detected at 2026-01-30 14:29:59.902595
+[2026-01-30 14:30:02.091680] Camera opened and frame captured.
+[2026-01-30 14:30:03.279674] YOLO: No person detected.
+[2026-01-30 14:30:03.282300] Camera released.
+[!] Motion detected at 2026-01-30 14:30:05.558662
+[2026-01-30 14:30:07.755069] Camera opened and frame captured.
+[2026-01-30 14:30:08.963395] YOLO: No person detected.
+[2026-01-30 14:30:08.966051] Camera released.
+[!] Motion detected at 2026-01-30 14:30:09.966765
+[2026-01-30 14:30:12.145801] Camera opened and frame captured.
+[2026-01-30 14:30:13.341120] YOLO: No person detected.
+[2026-01-30 14:30:13.343916] Camera released.
+[!] Motion detected at 2026-01-30 14:30:17.498770
+[2026-01-30 14:30:19.908738] Camera opened and frame captured.
+[2026-01-30 14:30:21.062341] YOLO: No person detected.
+[2026-01-30 14:30:21.064722] Camera released.
+[!] Motion detected at 2026-01-30 14:30:22.065341
+[2026-01-30 14:30:24.243352] Camera opened and frame captured.
+[2026-01-30 14:30:25.462675] YOLO: No person detected.
+[2026-01-30 14:30:25.465492] Camera released.
+[!] Motion detected at 2026-01-30 14:30:28.643694
+[2026-01-30 14:30:31.123393] Camera opened and frame captured.
+[2026-01-30 14:30:32.315871] YOLO: No person detected.
+[2026-01-30 14:30:32.318309] Camera released.
+[!] Motion detected at 2026-01-30 14:30:33.318796
+[2026-01-30 14:30:35.490752] Camera opened and frame captured.
+[2026-01-30 14:30:36.667001] YOLO: No person detected.
+[2026-01-30 14:30:36.669309] Camera released.
+[!] Motion detected at 2026-01-30 14:30:42.285451
+[2026-01-30 14:30:44.723101] Camera opened and frame captured.
+[2026-01-30 14:30:45.902476] YOLO: No person detected.
+[2026-01-30 14:30:45.905049] Camera released.
+[!] Motion detected at 2026-01-30 14:30:46.905557
+[2026-01-30 14:30:49.077039] Camera opened and frame captured.
+[2026-01-30 14:30:50.269837] YOLO: No person detected.
+[2026-01-30 14:30:50.272595] Camera released.
+[!] Motion detected at 2026-01-30 14:31:52.861491
+[2026-01-30 14:31:55.431831] Camera opened and frame captured.
+[2026-01-30 14:31:56.591979] YOLO: No person detected.
+[2026-01-30 14:31:56.594614] Camera released.
+[!] Motion detected at 2026-01-30 14:31:57.595107
+[2026-01-30 14:31:59.872495] Camera opened and frame captured.
+[2026-01-30 14:32:01.089884] YOLO: No person detected.
+[2026-01-30 14:32:01.092248] Camera released.
+[!] Motion detected at 2026-01-30 14:33:02.227468
+[2026-01-30 14:33:04.646682] Camera opened and frame captured.
+[2026-01-30 14:33:05.805532] YOLO: No person detected.
+[2026-01-30 14:33:05.808097] Camera released.
+[!] Motion detected at 2026-01-30 14:33:06.808653
+[2026-01-30 14:33:08.980522] Camera opened and frame captured.
+[2026-01-30 14:33:10.190660] YOLO: No person detected.
+[2026-01-30 14:33:10.193434] Camera released.
+[!] Motion detected at 2026-01-30 14:33:40.045647
+[2026-01-30 14:33:42.486869] Camera opened and frame captured.
+[2026-01-30 14:33:43.620136] YOLO: No person detected.
+[2026-01-30 14:33:43.641292] Camera released.
+[!] Motion detected at 2026-01-30 14:33:44.641762
+[2026-01-30 14:33:46.921538] Camera opened and frame captured.
+[2026-01-30 14:33:48.099752] YOLO: No person detected.
+[2026-01-30 14:33:48.102758] Camera released.
+[!] Motion detected at 2026-01-30 14:34:42.047012
+[2026-01-30 14:34:44.573431] Camera opened and frame captured.
+[2026-01-30 14:34:45.749424] YOLO: No person detected.
+[2026-01-30 14:34:45.752737] Camera released.
+[!] Motion detected at 2026-01-30 14:34:46.753516
+[2026-01-30 14:34:47.394998] [!] Failed to open camera.
+[2026-01-30 14:34:47.396734] [!] switching to cam 1 fail. 
+[2026-01-30 14:34:47.435619] Camera released.
+[!] Motion detected at 2026-01-30 14:34:48.439308
+[2026-01-30 14:34:50.631314] Camera opened and frame captured.
+20260130_143451 - YOLO detected person
+  Image saved to: /home/pi/detections/person_20260130_143451.jpg
+  Metadata saved to: /home/pi/metadata/person_20260130_143451.json
+  URL saved as: http://127.0.0.1:5000/detections/person_20260130_143451.jpg
+[2026-01-30 14:34:51.992834] Camera released.
+[!] Motion detected at 2026-01-30 14:34:52.997383
+[2026-01-30 14:34:53.648790] [!] Failed to open camera.
+[2026-01-30 14:34:53.651190] [!] switching to cam 1 fail. 
+[2026-01-30 14:34:53.651464] Camera released.
+[!] Motion detected at 2026-01-30 14:34:54.655006
+[2026-01-30 14:34:55.324847] [!] Failed to open camera.
+[2026-01-30 14:34:55.327491] [!] switching to cam 1 fail. 
+[2026-01-30 14:34:55.327763] Camera released.
+[!] Motion detected at 2026-01-30 14:34:56.331793
+[2026-01-30 14:34:56.975030] [!] Failed to open camera.
+[2026-01-30 14:34:56.977434] [!] switching to cam 1 fail. 
+[2026-01-30 14:34:56.977713] Camera released.
+[!] Motion detected at 2026-01-30 14:34:57.980971
+[2026-01-30 14:34:58.681442] [!] Failed to open camera.
+[2026-01-30 14:34:58.683789] [!] switching to cam 1 fail. 
+[2026-01-30 14:34:58.684238] Camera released.
+[!] Motion detected at 2026-01-30 14:34:59.687684
+[2026-01-30 14:35:00.331211] [!] Failed to open camera.
+[2026-01-30 14:35:00.333587] [!] switching to cam 1 fail. 
+[2026-01-30 14:35:00.333953] Camera released.
+[!] Motion detected at 2026-01-30 14:35:03.730068
+[2026-01-30 14:35:05.943135] Camera opened and frame captured.
+20260130_143507 - YOLO detected person
+  Image saved to: /home/pi/detections/person_20260130_143507.jpg
+  Metadata saved to: /home/pi/metadata/person_20260130_143507.json
+  URL saved as: http://127.0.0.1:5000/detections/person_20260130_143507.jpg
+[2026-01-30 14:35:07.310049] Camera released.
+[!] Motion detected at 2026-01-30 14:35:08.312095
+[2026-01-30 14:35:08.951910] [!] Failed to open camera.
+[2026-01-30 14:35:08.954256] [!] switching to cam 1 fail. 
+[2026-01-30 14:35:08.954531] Camera released.
+[!] Motion detected at 2026-01-30 14:35:09.957845
+[2026-01-30 14:35:10.597889] [!] Failed to open camera.
+[2026-01-30 14:35:10.600204] [!] switching to cam 1 fail. 
+[2026-01-30 14:35:10.600573] Camera released.
+[!] Motion detected at 2026-01-30 14:35:11.604134
+[2026-01-30 14:35:12.250737] [!] Failed to open camera.
+[2026-01-30 14:35:12.253077] [!] switching to cam 1 fail. 
+[2026-01-30 14:35:12.253509] Camera released.
+[!] Motion detected at 2026-01-30 14:41:36.791912
+[2026-01-30 14:41:39.412103] Camera opened and frame captured.
+[2026-01-30 14:41:40.548045] YOLO: No person detected.
+[2026-01-30 14:41:40.566774] Camera released.
+[!] Motion detected at 2026-01-30 14:41:41.567267
+[2026-01-30 14:41:43.742735] Camera opened and frame captured.
+[2026-01-30 14:41:44.918170] YOLO: No person detected.
+[2026-01-30 14:41:44.920587] Camera released.
+[!] Motion detected at 2026-01-30 14:41:56.253818
+[2026-01-30 14:41:58.692596] Camera opened and frame captured.
+[2026-01-30 14:41:59.823854] YOLO: No person detected.
+[2026-01-30 14:41:59.847120] Camera released.
+[!] Motion detected at 2026-01-30 14:42:00.847605
+[2026-01-30 14:42:03.024761] Camera opened and frame captured.
+[2026-01-30 14:42:04.222132] YOLO: No person detected.
+[2026-01-30 14:42:04.225469] Camera released.

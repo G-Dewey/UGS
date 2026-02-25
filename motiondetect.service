@@ -1,0 +1,14 @@
+[Unit]
+Description=Motion Detection Service
+After=network.target
+
+[Service]
+ExecStart=/home/pi/yolo-env/bin/python /home/pi/motion_cam.py
+WorkingDirectory=/home/pi
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+User=pi
+
+[Install]
+WantedBy=multi-user.target
